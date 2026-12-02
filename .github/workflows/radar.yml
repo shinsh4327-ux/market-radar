@@ -4,7 +4,12 @@ name: market-radar
 on:
   schedule:
     - cron: "7,37 * * * *"   # 30분마다. 한 번에 2~3분(분 단위 올림 과금)이 걸리므로 비공개 저장소 무료 한도를 감안한 값.
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      test_notify:
+        description: "알림 채널 시험 메시지를 보낸다"
+        type: boolean
+        default: false
 concurrency:
   group: market-radar
   cancel-in-progress: false
@@ -37,6 +42,7 @@ jobs:
           mkdir -p data
           python3 -B -m radar run
           python3 -B -m radar status
+          if [ "${{ inputs.test_notify }}" = "true" ]; then python3 -B -m radar test-notify; fi
       - name: 상태 저장
         if: always()
         uses: actions/cache/save@v4
