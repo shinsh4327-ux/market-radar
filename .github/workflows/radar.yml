@@ -3,7 +3,7 @@
 name: market-radar
 on:
   schedule:
-    - cron: "7,37 * * * *"   # 30분마다. 한 번에 2~3분(분 단위 올림 과금)이 걸리므로 비공개 저장소 무료 한도를 감안한 값.
+    - cron: "13,43 * * * *"   # 30분마다 (비공개 저장소 무료 한도를 감안한 간격)
   workflow_dispatch:
     inputs:
       test_notify:

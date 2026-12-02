@@ -316,6 +316,11 @@ class Pipeline:
                     fields.update({"tier": TIER_INSTANT, "status": "pending", "score": im.score})
                     story_instant = True
                 self.store.update_alert(existing["id"], **fields)
+            # 재채점 결과 이 스토리에서 아예 빠진 자산(점수가 기록 기준 아래로 떨어짐)의 '보내지 않은 즉시 알림'도 거둔다.
+            scored_assets = set(im.asset for im in impacts)
+            for row in self.store.story_alerts(sid):
+                if row["tier"] == TIER_INSTANT and row["status"] in ("pending", "held") and row["asset"] not in scored_assets:
+                    self.store.update_alert(row["id"], tier=TIER_DIGEST, status="expired", score=0.0)
             if story_instant:
                 instant_stories.append(sid)
         self.store.commit()

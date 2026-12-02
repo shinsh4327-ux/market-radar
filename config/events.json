@@ -30,7 +30,12 @@
           "\\bResearchAndMarkets\\b|\\bResearch and Markets\\b",
           "\\bCAGR\\b",
           "\\bMarket to (Reach|Hit|Grow|Surpass)\\b",
-          "\\b(outage|is down for)\\b.{0,40}\\b(users|reports?)\\b"
+          "\\b(outage|is down for)\\b.{0,40}\\b(users|reports?)\\b",
+          "\\bHere Are\\b",
+          "\\b\\d+ (Biggest|Best|Top|Key|Main) (Hurdles|Reasons|Stocks|Things|Takeaways|Risks|Questions)\\b",
+          "\\bCould Be (Coming|the Next|a Buy)\\b",
+          "\\bOne .{0,30}Stock Stands Out\\b",
+          "^Warning:"
         ],
         "ko": [
           "블랙프라이데이",
