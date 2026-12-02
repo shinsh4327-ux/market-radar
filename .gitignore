@@ -1,0 +1,8 @@
+data/
+config/settings.local.json
+config/secrets.json
+__pycache__/
+*.pyc
+.DS_Store
+tools/
+docs/research/

@@ -1,0 +1,767 @@
+{
+  "_comment": "watch=true 인 자산만 알림 대상. watch=false 는 '주체'로만 인식(이 회사 뉴스가 내 종목에 전파되는지 계산). priority 는 점수 배수(보유 종목은 1.1~1.2 권장). symbol 은 야후 파이낸스 심볼.",
+  "assets": [
+    {
+      "id": "NVDA",
+      "name": "Nvidia",
+      "name_ko": "엔비디아",
+      "market": "US",
+      "symbol": "NVDA",
+      "bench": "SMH",
+      "tickers": [
+        "NVDA"
+      ],
+      "aliases": [
+        "NVIDIA Corp",
+        "Jensen Huang",
+        "젠슨 황"
+      ],
+      "sectors": {
+        "semis": 1.0,
+        "ai_infra": 1.0
+      },
+      "sector_weight": 0.6,
+      "watch": true,
+      "priority": 1.0
+    },
+    {
+      "id": "MU",
+      "name": "Micron",
+      "name_ko": "마이크론",
+      "market": "US",
+      "symbol": "MU",
+      "bench": "SMH",
+      "tickers": [
+        "MU"
+      ],
+      "aliases": [
+        "Micron Technology"
+      ],
+      "sectors": {
+        "semis": 1.0,
+        "memory": 1.0
+      },
+      "sector_weight": 0.45,
+      "watch": true,
+      "priority": 1.0
+    },
+    {
+      "id": "AMD",
+      "name": "AMD",
+      "name_ko": "AMD",
+      "market": "US",
+      "symbol": "AMD",
+      "bench": "SMH",
+      "tickers": [
+        "AMD"
+      ],
+      "aliases": [
+        "Advanced Micro Devices",
+        "리사 수",
+        "Lisa Su"
+      ],
+      "sectors": {
+        "semis": 1.0,
+        "ai_infra": 0.8
+      },
+      "sector_weight": 0.35,
+      "watch": true,
+      "priority": 1.0
+    },
+    {
+      "id": "TSM",
+      "name": "TSMC",
+      "name_ko": "TSMC",
+      "market": "US",
+      "symbol": "TSM",
+      "bench": "SMH",
+      "tickers": [
+        "TSM"
+      ],
+      "aliases": [
+        "Taiwan Semiconductor",
+        "대만 반도체 제조"
+      ],
+      "sectors": {
+        "semis": 1.0,
+        "ai_infra": 0.8
+      },
+      "sector_weight": 0.5,
+      "watch": true,
+      "priority": 1.0
+    },
+    {
+      "id": "AVGO",
+      "name": "Broadcom",
+      "name_ko": "브로드컴",
+      "market": "US",
+      "symbol": "AVGO",
+      "bench": "SMH",
+      "tickers": [
+        "AVGO"
+      ],
+      "aliases": [],
+      "sectors": {
+        "semis": 1.0,
+        "ai_infra": 0.9
+      },
+      "sector_weight": 0.4,
+      "watch": true,
+      "priority": 1.0
+    },
+    {
+      "id": "ASML",
+      "name": "ASML",
+      "name_ko": "ASML",
+      "market": "US",
+      "symbol": "ASML",
+      "bench": "SMH",
+      "tickers": [
+        "ASML"
+      ],
+      "aliases": [],
+      "sectors": {
+        "semis": 1.0,
+        "semi_equip": 1.0
+      },
+      "sector_weight": 0.35,
+      "watch": true,
+      "priority": 1.0
+    },
+    {
+      "id": "005930",
+      "name": "Samsung Electronics",
+      "name_ko": "삼성전자",
+      "market": "KR",
+      "symbol": "005930.KS",
+      "bench": "091160.KS",
+      "tickers": [
+        "005930"
+      ],
+      "aliases": [
+        "Samsung Elec",
+        "Samsung",
+        "삼성전자",
+        "삼전"
+      ],
+      "exclude": [
+        "Samsung\\s+(Biologics|SDI|Heavy|Life|C&T|Securities|Fire|Electro-Mechanics|SDS|Display)",
+        "삼성전자우"
+      ],
+      "sectors": {
+        "semis": 0.8,
+        "memory": 1.0
+      },
+      "sector_weight": 0.5,
+      "watch": true,
+      "priority": 1.0
+    },
+    {
+      "id": "000660",
+      "name": "SK hynix",
+      "name_ko": "SK하이닉스",
+      "market": "KR",
+      "symbol": "000660.KS",
+      "bench": "091160.KS",
+      "tickers": [
+        "000660"
+      ],
+      "aliases": [
+        "SK Hynix",
+        "Hynix",
+        "하이닉스",
+        "SK 하이닉스",
+        "하닉",
+        "SKHY"
+      ],
+      "sectors": {
+        "semis": 1.0,
+        "memory": 1.0,
+        "ai_infra": 0.7
+      },
+      "sector_weight": 0.5,
+      "watch": true,
+      "priority": 1.0
+    },
+    {
+      "id": "042700",
+      "name": "Hanmi Semiconductor",
+      "name_ko": "한미반도체",
+      "market": "KR",
+      "symbol": "042700.KS",
+      "bench": "091160.KS",
+      "tickers": [
+        "042700"
+      ],
+      "aliases": [
+        "Hanmi Semi"
+      ],
+      "sectors": {
+        "semis": 1.0,
+        "semi_equip": 1.0
+      },
+      "sector_weight": 0.15,
+      "watch": true,
+      "priority": 1.0
+    },
+    {
+      "id": "MSFT",
+      "name": "Microsoft",
+      "name_ko": "마이크로소프트",
+      "market": "US",
+      "symbol": "MSFT",
+      "bench": "QQQ",
+      "tickers": [
+        "MSFT"
+      ],
+      "aliases": [
+        "마소",
+        "Azure",
+        "애저",
+        "Satya Nadella",
+        "나델라"
+      ],
+      "sectors": {
+        "bigtech": 1.0,
+        "hyperscaler": 1.0
+      },
+      "sector_weight": 0.5,
+      "watch": true,
+      "priority": 1.0
+    },
+    {
+      "id": "GOOGL",
+      "name": "Alphabet",
+      "name_ko": "알파벳",
+      "market": "US",
+      "symbol": "GOOGL",
+      "bench": "QQQ",
+      "tickers": [
+        "GOOGL",
+        "GOOG"
+      ],
+      "aliases": [
+        "Google",
+        "구글",
+        "Sundar Pichai",
+        "피차이"
+      ],
+      "sectors": {
+        "bigtech": 1.0,
+        "hyperscaler": 1.0
+      },
+      "sector_weight": 0.5,
+      "watch": true,
+      "priority": 1.0
+    },
+    {
+      "id": "AMZN",
+      "name": "Amazon",
+      "name_ko": "아마존",
+      "market": "US",
+      "symbol": "AMZN",
+      "bench": "QQQ",
+      "tickers": [
+        "AMZN"
+      ],
+      "aliases": [
+        "AWS",
+        "Amazon Web Services",
+        "Andy Jassy"
+      ],
+      "sectors": {
+        "bigtech": 1.0,
+        "hyperscaler": 1.0
+      },
+      "sector_weight": 0.5,
+      "watch": true,
+      "priority": 1.0
+    },
+    {
+      "id": "META",
+      "name": "Meta Platforms",
+      "name_ko": "메타",
+      "market": "US",
+      "symbol": "META",
+      "bench": "QQQ",
+      "tickers": [
+        "META"
+      ],
+      "aliases": [
+        "Meta",
+        "메타플랫폼스",
+        "Zuckerberg",
+        "저커버그",
+        "Facebook",
+        "페이스북"
+      ],
+      "sectors": {
+        "bigtech": 1.0,
+        "hyperscaler": 1.0
+      },
+      "sector_weight": 0.45,
+      "watch": true,
+      "priority": 1.0,
+      "exclude": [
+        "메타버스",
+        "메타인지",
+        "메타데이터",
+        "\\bmeta(verse|data)\\b"
+      ]
+    },
+    {
+      "id": "AAPL",
+      "name": "Apple",
+      "name_ko": "애플",
+      "market": "US",
+      "symbol": "AAPL",
+      "bench": "QQQ",
+      "tickers": [
+        "AAPL"
+      ],
+      "aliases": [
+        "아이폰",
+        "iPhone",
+        "Tim Cook",
+        "팀 쿡"
+      ],
+      "sectors": {
+        "bigtech": 1.0
+      },
+      "sector_weight": 0.5,
+      "watch": true,
+      "priority": 1.0
+    },
+    {
+      "id": "TSLA",
+      "name": "Tesla",
+      "name_ko": "테슬라",
+      "market": "US",
+      "symbol": "TSLA",
+      "bench": "QQQ",
+      "tickers": [
+        "TSLA"
+      ],
+      "aliases": [
+        "Elon Musk",
+        "일론 머스크"
+      ],
+      "sectors": {
+        "bigtech": 0.7
+      },
+      "sector_weight": 0.3,
+      "watch": true,
+      "priority": 1.0
+    },
+    {
+      "id": "INTC",
+      "name": "Intel",
+      "name_ko": "인텔",
+      "market": "US",
+      "symbol": "INTC",
+      "bench": "SMH",
+      "tickers": [
+        "INTC"
+      ],
+      "aliases": [],
+      "sectors": {
+        "semis": 1.0
+      },
+      "sector_weight": 0.25,
+      "watch": false
+    },
+    {
+      "id": "ORCL",
+      "name": "Oracle",
+      "name_ko": "오라클",
+      "market": "US",
+      "symbol": "ORCL",
+      "bench": "QQQ",
+      "tickers": [
+        "ORCL"
+      ],
+      "aliases": [],
+      "sectors": {
+        "hyperscaler": 0.8
+      },
+      "sector_weight": 0.25,
+      "watch": false
+    },
+    {
+      "id": "OPENAI",
+      "name": "OpenAI",
+      "name_ko": "오픈AI",
+      "market": "PRIVATE",
+      "tickers": [],
+      "aliases": [
+        "오픈에이아이",
+        "ChatGPT",
+        "챗GPT",
+        "Sam Altman",
+        "샘 올트먼",
+        "Stargate",
+        "스타게이트"
+      ],
+      "sectors": {
+        "hyperscaler": 0.8
+      },
+      "sector_weight": 0.3,
+      "watch": false
+    },
+    {
+      "id": "AMAT",
+      "name": "Applied Materials",
+      "name_ko": "어플라이드 머티어리얼즈",
+      "market": "US",
+      "symbol": "AMAT",
+      "bench": "SMH",
+      "tickers": [
+        "AMAT"
+      ],
+      "aliases": [
+        "어플라이드"
+      ],
+      "sectors": {
+        "semis": 1.0,
+        "semi_equip": 1.0
+      },
+      "sector_weight": 0.2,
+      "watch": false
+    },
+    {
+      "id": "LRCX",
+      "name": "Lam Research",
+      "name_ko": "램리서치",
+      "market": "US",
+      "symbol": "LRCX",
+      "bench": "SMH",
+      "tickers": [
+        "LRCX"
+      ],
+      "aliases": [],
+      "sectors": {
+        "semis": 1.0,
+        "semi_equip": 1.0
+      },
+      "sector_weight": 0.2,
+      "watch": false
+    },
+    {
+      "id": "SNDK",
+      "name": "SanDisk",
+      "name_ko": "샌디스크",
+      "market": "US",
+      "symbol": "SNDK",
+      "bench": "SMH",
+      "tickers": [
+        "SNDK"
+      ],
+      "aliases": [
+        "Sandisk"
+      ],
+      "sectors": {
+        "semis": 1.0,
+        "memory": 0.8
+      },
+      "sector_weight": 0.1,
+      "watch": false
+    },
+    {
+      "id": "KIOXIA",
+      "name": "Kioxia",
+      "name_ko": "키옥시아",
+      "market": "JP",
+      "tickers": [],
+      "aliases": [],
+      "sectors": {
+        "semis": 1.0,
+        "memory": 0.8
+      },
+      "sector_weight": 0.1,
+      "watch": false
+    },
+    {
+      "id": "CXMT",
+      "name": "CXMT",
+      "name_ko": "창신메모리",
+      "market": "PRIVATE",
+      "tickers": [],
+      "aliases": [
+        "ChangXin Memory",
+        "창신메모리테크놀로지",
+        "YMTC",
+        "양쯔메모리"
+      ],
+      "sectors": {
+        "memory": 0.5
+      },
+      "sector_weight": 0.05,
+      "watch": false
+    }
+  ],
+  "sectors": [
+    {
+      "id": "semis",
+      "name_ko": "반도체",
+      "bench": "SMH",
+      "watch": true,
+      "priority": 1.0,
+      "aliases": [
+        "semiconductor",
+        "semiconductors",
+        "chipmaker",
+        "chipmakers",
+        "chip stocks",
+        "chip sector",
+        "chip industry",
+        "반도체",
+        "반도체주",
+        "필라델피아 반도체",
+        "SOX index"
+      ]
+    },
+    {
+      "id": "memory",
+      "name_ko": "메모리 반도체",
+      "bench": "SMH",
+      "watch": true,
+      "priority": 1.0,
+      "aliases": [
+        "DRAM",
+        "D램",
+        "NAND",
+        "낸드",
+        "HBM",
+        "memory chip",
+        "memory chips",
+        "memory prices",
+        "memory market",
+        "메모리 반도체",
+        "메모리 가격",
+        "고대역폭메모리"
+      ]
+    },
+    {
+      "id": "ai_infra",
+      "name_ko": "AI 인프라",
+      "bench": "SMH",
+      "watch": true,
+      "priority": 1.0,
+      "aliases": [
+        "AI chip",
+        "AI chips",
+        "AI accelerator",
+        "AI accelerators",
+        "GPU",
+        "data center",
+        "data centers",
+        "datacenter",
+        "데이터센터",
+        "AI 반도체",
+        "AI 칩",
+        "AI 인프라",
+        "AI infrastructure"
+      ]
+    },
+    {
+      "id": "semi_equip",
+      "name_ko": "반도체 장비",
+      "bench": "SMH",
+      "watch": false,
+      "aliases": [
+        "chip equipment",
+        "semiconductor equipment",
+        "wafer fab equipment",
+        "반도체 장비",
+        "EUV",
+        "TC본더",
+        "TC 본더"
+      ]
+    },
+    {
+      "id": "bigtech",
+      "name_ko": "미국 빅테크",
+      "bench": "QQQ",
+      "watch": true,
+      "priority": 1.0,
+      "aliases": [
+        "Big Tech",
+        "big tech",
+        "Magnificent Seven",
+        "Magnificent 7",
+        "Mag 7",
+        "megacap tech",
+        "빅테크",
+        "매그니피센트7",
+        "M7"
+      ]
+    },
+    {
+      "id": "hyperscaler",
+      "name_ko": "하이퍼스케일러(AI 설비투자)",
+      "bench": "QQQ",
+      "watch": true,
+      "priority": 1.0,
+      "aliases": [
+        "hyperscaler",
+        "hyperscalers",
+        "AI capex",
+        "AI spending",
+        "cloud capex",
+        "하이퍼스케일러",
+        "AI 설비투자",
+        "AI 투자",
+        "클라우드 설비투자"
+      ]
+    }
+  ],
+  "factors": [
+    {
+      "id": "spx",
+      "name_ko": "S&P 500",
+      "symbol": "^GSPC",
+      "unit": "pct",
+      "region": "US",
+      "role": "market",
+      "watch": false,
+      "aliases": []
+    },
+    {
+      "id": "ndx",
+      "name_ko": "나스닥",
+      "symbol": "^IXIC",
+      "unit": "pct",
+      "region": "US",
+      "role": "market",
+      "watch": true,
+      "priority": 0.9,
+      "aliases": []
+    },
+    {
+      "id": "sox",
+      "name_ko": "필라델피아 반도체지수",
+      "symbol": "^SOX",
+      "unit": "pct",
+      "region": "US",
+      "watch": true,
+      "priority": 1.0,
+      "aliases": []
+    },
+    {
+      "id": "kospi",
+      "name_ko": "코스피",
+      "symbol": "^KS11",
+      "unit": "pct",
+      "region": "KR",
+      "role": "market",
+      "watch": true,
+      "priority": 0.9,
+      "aliases": []
+    },
+    {
+      "id": "us10y",
+      "name_ko": "미 10년물 금리",
+      "symbol": "^TNX",
+      "unit": "bp",
+      "bp_scale": 100.0,
+      "region": "US",
+      "watch": true,
+      "priority": 1.0,
+      "aliases": [
+        "10-year yield",
+        "10-year Treasury",
+        "Treasury yields",
+        "bond yields",
+        "국채금리",
+        "국채 금리",
+        "10년물",
+        "FOMC",
+        "Fed rate",
+        "rate cut",
+        "rate hike",
+        "금리 인하",
+        "금리 인상",
+        "기준금리",
+        "연준",
+        "Federal Reserve",
+        "Powell",
+        "파월"
+      ]
+    },
+    {
+      "id": "usdkrw",
+      "name_ko": "원/달러 환율",
+      "symbol": "KRW=X",
+      "unit": "pct",
+      "region": "FX",
+      "watch": true,
+      "priority": 1.0,
+      "aliases": [
+        "USD/KRW",
+        "won-dollar",
+        "Korean won",
+        "원/달러",
+        "원달러",
+        "원·달러",
+        "환율",
+        "원화 강세",
+        "원화 약세",
+        "외환시장"
+      ]
+    },
+    {
+      "id": "dxy",
+      "name_ko": "달러 인덱스",
+      "symbol": "DX-Y.NYB",
+      "unit": "pct",
+      "region": "FX",
+      "watch": true,
+      "priority": 0.8,
+      "aliases": [
+        "dollar index",
+        "DXY",
+        "달러인덱스",
+        "달러 인덱스",
+        "달러 강세",
+        "달러 약세"
+      ]
+    },
+    {
+      "id": "wti",
+      "name_ko": "WTI 유가",
+      "symbol": "CL=F",
+      "unit": "pct",
+      "region": "US",
+      "watch": true,
+      "priority": 0.7,
+      "aliases": [
+        "crude oil",
+        "oil prices",
+        "WTI",
+        "Brent",
+        "국제유가",
+        "유가"
+      ]
+    },
+    {
+      "id": "vix",
+      "name_ko": "VIX 변동성지수",
+      "symbol": "^VIX",
+      "unit": "pct",
+      "region": "US",
+      "watch": true,
+      "priority": 0.8,
+      "aliases": [
+        "VIX",
+        "volatility index",
+        "변동성지수",
+        "공포지수"
+      ]
+    }
+  ],
+  "benchmarks": [
+    "SMH",
+    "QQQ",
+    "SPY"
+  ]
+}

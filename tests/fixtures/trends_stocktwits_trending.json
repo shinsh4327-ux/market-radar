@@ -1,0 +1,307 @@
+{
+ "response": {
+  "status": 200
+ },
+ "symbols": [
+  {
+   "id": 4048,
+   "symbol": "VRTX",
+   "title": "Vertex Pharmaceuticals, Inc.",
+   "trending_score": 7.91607,
+   "rank": 1,
+   "watchlist_count": 13052,
+   "sector": "HealthTechnology",
+   "industry": "PharmaceuticalsMajor"
+  },
+  {
+   "id": 8660,
+   "symbol": "TSLA",
+   "title": "Tesla Inc",
+   "trending_score": 7.87582,
+   "rank": 2,
+   "watchlist_count": 1075225,
+   "sector": "ConsumerDurables",
+   "industry": "MotorVehicles"
+  },
+  {
+   "id": 180,
+   "symbol": "EXK",
+   "title": "Endeavour Silver Corp.",
+   "trending_score": 6.0725,
+   "rank": 3,
+   "watchlist_count": 5603,
+   "sector": "NonEnergyMinerals",
+   "industry": "PreciousMetals"
+  },
+  {
+   "id": 13746,
+   "symbol": "AMP.X",
+   "title": "AMP Token",
+   "trending_score": 4.19237,
+   "rank": 4,
+   "watchlist_count": 22148,
+   "sector": "Miscellaneous",
+   "industry": "InvestmentTrustsOrMutualFunds"
+  },
+  {
+   "id": 11785,
+   "symbol": "SNOW",
+   "title": "Snowflake Inc",
+   "trending_score": 4.10768,
+   "rank": 5,
+   "watchlist_count": 58778,
+   "sector": "TechnologyServices",
+   "industry": "PackagedSoftware"
+  },
+  {
+   "id": 14749,
+   "symbol": "REPL",
+   "title": "Replimune Group Inc",
+   "trending_score": 4.03641,
+   "rank": 6,
+   "watchlist_count": 4914,
+   "sector": "HealthTechnology",
+   "industry": "Biotechnology"
+  },
+  {
+   "id": 418,
+   "symbol": "NVDL",
+   "title": "GraniteShares 2x Long NVDA Daily ETF",
+   "trending_score": 3.81848,
+   "rank": 7,
+   "watchlist_count": 5781,
+   "sector": "Miscellaneous",
+   "industry": "InvestmentTrustsOrMutualFunds"
+  },
+  {
+   "id": 5267,
+   "symbol": "EWZ",
+   "title": "iShares MSCI Brazil ETF",
+   "trending_score": 3.76315,
+   "rank": 8,
+   "watchlist_count": 5643,
+   "sector": "Miscellaneous",
+   "industry": "InvestmentTrustsOrMutualFunds"
+  },
+  {
+   "id": 5281,
+   "symbol": "F",
+   "title": "Ford Motor Co",
+   "trending_score": 3.74928,
+   "rank": 9,
+   "watchlist_count": 186168,
+   "sector": "ConsumerDurables",
+   "industry": "MotorVehicles"
+  },
+  {
+   "id": 2135,
+   "symbol": "HIMX",
+   "title": "Himax Technologies, Inc.",
+   "trending_score": 3.48376,
+   "rank": 10,
+   "watchlist_count": 18639,
+   "sector": "ElectronicTechnology",
+   "industry": "Semiconductors"
+  },
+  {
+   "id": 9675,
+   "symbol": "MPC",
+   "title": "Marathon Petroleum Corp",
+   "trending_score": 3.27089,
+   "rank": 11,
+   "watchlist_count": 8315,
+   "sector": "EnergyMinerals",
+   "industry": "OilRefiningOrMarketing"
+  },
+  {
+   "id": 7396,
+   "symbol": "TGT",
+   "title": "Target Corp",
+   "trending_score": 3.19733,
+   "rank": 12,
+   "watchlist_count": 50234,
+   "sector": "RetailTrade",
+   "industry": "SpecialtyStores"
+  },
+  {
+   "id": 107812,
+   "symbol": "NTSK",
+   "title": "Netskope Inc. - Ordinary Shares - Class A",
+   "trending_score": 3.15972,
+   "rank": 13,
+   "watchlist_count": 1904,
+   "sector": "TechnologyServices",
+   "industry": "PackagedSoftware"
+  },
+  {
+   "id": 11391,
+   "symbol": "TGTX",
+   "title": "TG Therapeutics Inc",
+   "trending_score": 3.06818,
+   "rank": 14,
+   "watchlist_count": 22031,
+   "sector": "HealthTechnology",
+   "industry": "PharmaceuticalsMajor"
+  },
+  {
+   "id": 15135,
+   "symbol": "ALIT",
+   "title": "Alight Inc. ",
+   "trending_score": 3.00522,
+   "rank": 15,
+   "watchlist_count": 4790,
+   "sector": "TechnologyServices",
+   "industry": "InformationTechnologyServices"
+  },
+  {
+   "id": 6119,
+   "symbol": "KSS",
+   "title": "Kohl's Corp",
+   "trending_score": 2.97947,
+   "rank": 16,
+   "watchlist_count": 19516,
+   "sector": "RetailTrade",
+   "industry": "DepartmentStores"
+  },
+  {
+   "id": 29013,
+   "symbol": "MLYS",
+   "title": "Mineralys Therapeutics Inc",
+   "trending_score": 2.88366,
+   "rank": 17,
+   "watchlist_count": 834,
+   "sector": "HealthTechnology",
+   "industry": "Biotechnology"
+  },
+  {
+   "id": 738,
+   "symbol": "ADBE",
+   "title": "Adobe Inc",
+   "trending_score": 2.8337,
+   "rank": 18,
+   "watchlist_count": 50871,
+   "sector": "TechnologyServices",
+   "industry": "PackagedSoftware"
+  },
+  {
+   "id": 46553,
+   "symbol": "NMAX",
+   "title": "Newsmax Inc",
+   "trending_score": 2.823,
+   "rank": 19,
+   "watchlist_count": 5832,
+   "sector": "ConsumerServices",
+   "industry": "Broadcasting"
+  },
+  {
+   "id": 7711,
+   "symbol": "WDC",
+   "title": "Western Digital Corp.",
+   "trending_score": 2.77141,
+   "rank": 20,
+   "watchlist_count": 22768,
+   "sector": "ElectronicTechnology",
+   "industry": "ComputerPeripherals"
+  },
+  {
+   "id": 4436,
+   "symbol": "B",
+   "title": "Barrick Mining Corp",
+   "trending_score": 2.71054,
+   "rank": 21,
+   "watchlist_count": 32330,
+   "sector": "NonEnergyMinerals",
+   "industry": "PreciousMetals"
+  },
+  {
+   "id": 11489,
+   "symbol": "TWLO",
+   "title": "Twilio Inc",
+   "trending_score": 2.64319,
+   "rank": 22,
+   "watchlist_count": 45407,
+   "sector": "TechnologyServices",
+   "industry": "PackagedSoftware"
+  },
+  {
+   "id": 189250,
+   "symbol": "HELP",
+   "title": "Helus Pharma Inc.",
+   "trending_score": 2.53956,
+   "rank": 23,
+   "watchlist_count": 8742,
+   "sector": "HealthTechnology",
+   "industry": "PharmaceuticalsMajor"
+  },
+  {
+   "id": 16092,
+   "symbol": "ABNB",
+   "title": "Airbnb Inc",
+   "trending_score": 2.53455,
+   "rank": 24,
+   "watchlist_count": 55085,
+   "sector": "ConsumerServices",
+   "industry": "HotelsOrResortsOrCruiselines"
+  },
+  {
+   "id": 9358,
+   "symbol": "GM",
+   "title": "General Motors Company",
+   "trending_score": 2.52375,
+   "rank": 25,
+   "watchlist_count": 50646,
+   "sector": "ConsumerDurables",
+   "industry": "MotorVehicles"
+  },
+  {
+   "id": 15484,
+   "symbol": "XP",
+   "title": "XP Inc - Ordinary Shares - Class A",
+   "trending_score": 2.47459,
+   "rank": 26,
+   "watchlist_count": 1420,
+   "sector": "Finance",
+   "industry": "InvestmentBanksOrBrokers"
+  },
+  {
+   "id": 15982,
+   "symbol": "FUBO",
+   "title": "fuboTV Inc",
+   "trending_score": 2.46303,
+   "rank": 27,
+   "watchlist_count": 67552,
+   "sector": "TechnologyServices",
+   "industry": "InternetSoftwareOrServices"
+  },
+  {
+   "id": 16119,
+   "symbol": "RBLX",
+   "title": "Roblox Corp.",
+   "trending_score": 2.39656,
+   "rank": 28,
+   "watchlist_count": 66026,
+   "sector": "TechnologyServices",
+   "industry": "PackagedSoftware"
+  },
+  {
+   "id": 14705,
+   "symbol": "XERS",
+   "title": "Xeris Biopharma Holdings Inc",
+   "trending_score": 2.38182,
+   "rank": 29,
+   "watchlist_count": 10959,
+   "sector": "HealthTechnology",
+   "industry": "Biotechnology"
+  },
+  {
+   "id": 3290,
+   "symbol": "QCOM",
+   "title": "Qualcomm, Inc.",
+   "trending_score": 2.36221,
+   "rank": 30,
+   "watchlist_count": 78242,
+   "sector": "ElectronicTechnology",
+   "industry": "Semiconductors"
+  }
+ ]
+}

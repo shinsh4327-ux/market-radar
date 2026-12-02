@@ -1,0 +1,254 @@
+{
+ "response": {
+  "status": 200
+ },
+ "symbol": {
+  "symbol": "ASML",
+  "watchlist_count": 33212
+ },
+ "cursor": {
+  "more": true,
+  "since": 670300183,
+  "max": 670175882
+ },
+ "messages": [
+  {
+   "id": 670300183,
+   "created_at": "2026-11-27T17:13:28Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670282104,
+   "created_at": "2026-11-27T14:37:51Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670277165,
+   "created_at": "2026-11-27T13:28:01Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670276201,
+   "created_at": "2026-11-27T13:07:08Z",
+   "entities": {
+    "sentiment": {
+     "basic": "Bullish"
+    }
+   }
+  },
+  {
+   "id": 670271957,
+   "created_at": "2026-11-27T10:33:40Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670271518,
+   "created_at": "2026-11-27T10:08:04Z",
+   "entities": {
+    "sentiment": {
+     "basic": "Bullish"
+    }
+   }
+  },
+  {
+   "id": 670261987,
+   "created_at": "2026-11-27T01:51:08Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670256897,
+   "created_at": "2026-11-26T21:17:14Z",
+   "entities": {
+    "sentiment": {
+     "basic": "Bullish"
+    }
+   }
+  },
+  {
+   "id": 670256866,
+   "created_at": "2026-11-26T21:14:52Z",
+   "entities": {
+    "sentiment": {
+     "basic": "Bullish"
+    }
+   }
+  },
+  {
+   "id": 670256418,
+   "created_at": "2026-11-26T20:51:18Z",
+   "entities": {
+    "sentiment": {
+     "basic": "Bullish"
+    }
+   }
+  },
+  {
+   "id": 670253927,
+   "created_at": "2026-11-26T18:59:00Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670251843,
+   "created_at": "2026-11-26T17:32:23Z",
+   "entities": {
+    "sentiment": {
+     "basic": "Bullish"
+    }
+   }
+  },
+  {
+   "id": 670251815,
+   "created_at": "2026-11-26T17:31:07Z",
+   "entities": {
+    "sentiment": {
+     "basic": "Bullish"
+    }
+   }
+  },
+  {
+   "id": 670251297,
+   "created_at": "2026-11-26T17:12:04Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670249846,
+   "created_at": "2026-11-26T16:19:29Z",
+   "entities": {
+    "sentiment": {
+     "basic": "Bullish"
+    }
+   }
+  },
+  {
+   "id": 670247336,
+   "created_at": "2026-11-26T14:45:59Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670245967,
+   "created_at": "2026-11-26T13:47:57Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670244820,
+   "created_at": "2026-11-26T12:53:20Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670244506,
+   "created_at": "2026-11-26T12:35:12Z",
+   "entities": {
+    "sentiment": {
+     "basic": "Bullish"
+    }
+   }
+  },
+  {
+   "id": 670240611,
+   "created_at": "2026-11-26T05:58:36Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670237274,
+   "created_at": "2026-11-26T02:37:18Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670234740,
+   "created_at": "2026-11-26T01:07:54Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670229422,
+   "created_at": "2026-11-25T23:05:59Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670219659,
+   "created_at": "2026-11-25T20:45:42Z",
+   "entities": {
+    "sentiment": {
+     "basic": "Bullish"
+    }
+   }
+  },
+  {
+   "id": 670208309,
+   "created_at": "2026-11-25T19:09:58Z",
+   "entities": {
+    "sentiment": {
+     "basic": "Bullish"
+    }
+   }
+  },
+  {
+   "id": 670207618,
+   "created_at": "2026-11-25T19:05:26Z",
+   "entities": {
+    "sentiment": {
+     "basic": "Bullish"
+    }
+   }
+  },
+  {
+   "id": 670197833,
+   "created_at": "2026-11-25T17:56:07Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670190026,
+   "created_at": "2026-11-25T17:06:06Z",
+   "entities": {
+    "sentiment": {
+     "basic": "Bullish"
+    }
+   }
+  },
+  {
+   "id": 670189693,
+   "created_at": "2026-11-25T17:03:55Z",
+   "entities": {
+    "sentiment": null
+   }
+  },
+  {
+   "id": 670175882,
+   "created_at": "2026-11-25T15:39:24Z",
+   "entities": {
+    "sentiment": {
+     "basic": "Bearish"
+    }
+   }
+  }
+ ]
+}

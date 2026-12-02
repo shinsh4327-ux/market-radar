@@ -1,0 +1,52 @@
+{
+ "count": 807,
+ "pages": 9,
+ "current_page": 2,
+ "results": [
+  {
+   "rank": 101,
+   "ticker": "PUMP",
+   "name": "ProPetro",
+   "mentions": 3,
+   "upvotes": 7,
+   "rank_24h_ago": 100,
+   "mentions_24h_ago": 5
+  },
+  {
+   "rank": 102,
+   "ticker": "RBLX",
+   "name": "Roblox",
+   "mentions": 3,
+   "upvotes": 5,
+   "rank_24h_ago": 0,
+   "mentions_24h_ago": null
+  },
+  {
+   "rank": 103,
+   "ticker": "OUT",
+   "name": "Outfront Media",
+   "mentions": 3,
+   "upvotes": 8,
+   "rank_24h_ago": 81,
+   "mentions_24h_ago": 6
+  },
+  {
+   "rank": 104,
+   "ticker": "IREN",
+   "name": "Iris Energy",
+   "mentions": 3,
+   "upvotes": 6,
+   "rank_24h_ago": 75,
+   "mentions_24h_ago": 6
+  },
+  {
+   "rank": 147,
+   "ticker": "TSM",
+   "name": "TSMC",
+   "mentions": 1,
+   "upvotes": 0,
+   "rank_24h_ago": 60,
+   "mentions_24h_ago": 12
+  }
+ ]
+}

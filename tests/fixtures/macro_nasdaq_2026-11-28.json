@@ -1,0 +1,112 @@
+{
+"data": {
+"asOf": "Fri, Nov 27, 2026",
+"headers": {
+"gmt": "Time",
+"country": "Country",
+"eventName": "Event",
+"actual": "Actual",
+"consensus": "Consensus",
+"previous": "Previous",
+"description": "Description"
+},
+"rows": [
+{
+"gmt": "02:45",
+"country": "France",
+"eventName": "French Consumer Spending",
+"actual": "0.0%",
+"consensus": "0.1%",
+"previous": "-0.9%",
+"description": "French Consumer Spending measures the change in the inflatio"
+},
+{
+"gmt": "02:45",
+"country": "France",
+"eventName": "French CPI",
+"actual": "-0.7%",
+"consensus": "-0.2%",
+"previous": "0.4%",
+"description": "The French Consumer Price Index (CPI) measures the changes i"
+},
+{
+"gmt": "02:45",
+"country": "France",
+"eventName": "French CPI",
+"actual": "2.9%",
+"consensus": "3.2%",
+"previous": "3.4%",
+"description": "The French Consumer Price Index (CPI) measures the changes i"
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Goods Trade Balance",
+"actual": "-149.50B",
+"consensus": "-135.90B",
+"previous": "-135.08B",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Retail Inventories Ex Auto",
+"actual": "0.6%",
+"consensus": " ",
+"previous": "0.7%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Wholesale Inventories",
+"actual": "0.9%",
+"consensus": "0.5%",
+"previous": "0.8%",
+"description": ""
+},
+{
+"gmt": "09:40",
+"country": "United States",
+"eventName": "Dallas Fed PCE",
+"actual": "2.80%",
+"consensus": " ",
+"previous": "2.80%",
+"description": ""
+},
+{
+"gmt": "16:30",
+"country": "United States",
+"eventName": "Fed's Balance Sheet",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "6,741B",
+"description": ""
+},
+{
+"gmt": "16:30",
+"country": "United States",
+"eventName": "Reserve Balances with Federal Reserve Banks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "3.001T",
+"description": ""
+},
+{
+"gmt": "All Day",
+"country": "United States",
+"eventName": "United States - Thanksgiving Day - Early close at 13:00",
+"actual": " ",
+"consensus": " ",
+"previous": " ",
+"description": ""
+}
+]
+},
+"message": null,
+"status": {
+"rCode": 200,
+"bCodeMessage": null,
+"developerMessage": null
+}
+}

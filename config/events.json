@@ -1,0 +1,1373 @@
+{
+  "_comment": "이벤트 유형표. base=직접 당사자에 대한 기본 강도(0..1), move_pct=전형적 초과수익 변동폭(%)의 대략치, half_life_h=뉴스 가치 반감기. transmit=경로별 전달 계수(음수=반대 방향). 모든 숫자는 출발점용 사전값이며 `radar calibrate` 결과를 보고 직접 조정한다.",
+  "event_types": {
+    "noise": {
+      "label": "홍보·투자칼럼(저가치)",
+      "base": 0.05,
+      "move_pct": 0.3,
+      "half_life_h": 12,
+      "prior": 2.0,
+      "patterns": {
+        "en": [
+          "\\bBlack Friday\\b|\\bCyber Monday\\b|\\bPrime Day\\b",
+          "\\b(best|top|early|hottest)\\b[^.]{0,40}\\bdeals\\b",
+          "\\bdeals? (of the day|you can|to shop|under \\$)",
+          "\\$\\d+ off\\b",
+          "\\b\\d+% off\\b(?! (its|their|the|record|all-time|highs?|lows?|peak))",
+          "\\b(on sale|cheapest|lowest price ever)\\b",
+          "^Why (Is|Are|Did|Does)\\b",
+          "\\bSince Last Earnings Report\\b",
+          "\\bstocks? to (buy|watch|sell|own)\\b",
+          "\\bshould you (buy|sell|invest)\\b",
+          "^Prediction:",
+          "\\bHere(’|')?s (why|what|how)\\b",
+          "^\\d+ (stocks|reasons|things|ways)\\b",
+          "\\b(millionaire|retire|passive income)\\b",
+          "\\bbetter (buy|stock)\\b",
+          "\\bhands-on\\b|\\breview:|\\bhow to watch\\b",
+          "\\bZacks\\b|\\bMotley Fool\\b",
+          "\\bMarket\\b.{0,60}\\b(Analysis|Size|Share|Research|Outlook|Forecast|Trends|Opportunities)\\b.{0,40}\\b(Report|20\\d\\d\\s*[-–]\\s*20\\d\\d|CAGR)\\b",
+          "\\bResearchAndMarkets\\b|\\bResearch and Markets\\b",
+          "\\bCAGR\\b",
+          "\\bMarket to (Reach|Hit|Grow|Surpass)\\b",
+          "\\b(outage|is down for)\\b.{0,40}\\b(users|reports?)\\b"
+        ],
+        "ko": [
+          "블랙프라이데이",
+          "특가",
+          "할인 ?(행사|판매|쿠폰)",
+          "사은품",
+          "이벤트 (진행|실시)",
+          "오늘의 운세",
+          "\\[포토\\]",
+          "\\[인사\\]",
+          "\\[부고\\]",
+          "후기",
+          "언박싱",
+          "추천주",
+          "급등주 포착",
+          "무료 ?(추천|리딩)",
+          "리딩방"
+        ]
+      },
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.0,
+        "sector": 0.0
+      }
+    },
+    "earnings": {
+      "label": "실적 발표",
+      "base": 0.7,
+      "move_pct": 6.0,
+      "half_life_h": 72,
+      "patterns": {
+        "en": [
+          "\\bearnings\\b",
+          "\\bQ[1-4]\\b.*\\b(results|profit|revenue)\\b",
+          "\\b(quarterly|full-year|fiscal)\\s+(results|profit|revenue|earnings)\\b",
+          "\\bEPS\\b",
+          "\\b(beats?|tops?|miss(es)?)\\s+(estimates|expectations|forecasts|consensus)\\b",
+          "\\boperating profit\\b",
+          "\\bnet income\\b"
+        ],
+        "ko": [
+          "실적",
+          "영업이익",
+          "영업익",
+          "순이익",
+          "매출액",
+          "어닝",
+          "분기 매출",
+          "컨센서스"
+        ]
+      },
+      "pos_patterns": [
+        "\\b(beats?|tops?|exceeds?|surpass(es)?|record)\\b",
+        "상회",
+        "서프라이즈",
+        "호실적",
+        "사상 최대",
+        "흑자전환",
+        "깜짝 실적"
+      ],
+      "neg_patterns": [
+        "\\b(miss(es|ed)?|falls? short|disappoint\\w*|shortfall)\\b",
+        "하회",
+        "어닝 ?쇼크",
+        "쇼크",
+        "부진",
+        "적자전환",
+        "적자 ?확대"
+      ],
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.8,
+        "customer": 0.2,
+        "peer": 0.9,
+        "sector": 0.5
+      }
+    },
+    "guidance": {
+      "label": "가이던스·전망",
+      "base": 0.75,
+      "move_pct": 7.0,
+      "half_life_h": 120,
+      "prior": 1.2,
+      "patterns": {
+        "en": [
+          "\\bguidance\\b",
+          "\\bforecasts?\\b.*\\b(revenue|sales|profit)\\b",
+          "\\b(rais(?:e|es|ed|ing)|lift(?:s|ed|ing)?|cuts?|lower(?:s|ed|ing)?|slash(?:es|ed|ing)?)\\s+(its\\s+)?(full-year|annual|quarterly|revenue|sales|profit)?\\s*(forecast|guidance|outlook|target)\\b",
+          "\\bpre-?announc\\w+\\b",
+          "\\bprofit warning\\b",
+          "\\b(revenue|sales|profit|earnings|margin|demand|full-year|annual|quarterly|fiscal|20\\d\\d)\\s+outlook\\b",
+          "\\boutlook\\b.{0,40}\\b(rais\\w+|cuts?|lift\\w*|lower\\w*|boost\\w*|slash\\w*|trim\\w*|above|below|tops?|miss\\w*|disappoint\\w*|strong|weak)\\b",
+          "\\b(rais\\w+|cuts?|lift\\w*|lower\\w*|boost\\w*|slash\\w*|trim\\w*|upbeat|downbeat|bleak|rosy)\\b.{0,30}\\boutlook\\b"
+        ],
+        "ko": [
+          "가이던스",
+          "실적 전망",
+          "매출 전망",
+          "전망치 (상향|하향)",
+          "잠정실적",
+          "잠정 실적"
+        ]
+      },
+      "pos_patterns": [
+        "\\b(rais(?:e|es|ed|ing)|lift(?:s|ed|ing)?|boost(?:s|ed|ing)?|hik(?:e|es|ed|ing)|above)\\b",
+        "상향",
+        "상회"
+      ],
+      "neg_patterns": [
+        "\\b(cuts?|lower(?:s|ed|ing)?|slash(?:es|ed|ing)?|trim(?:s|med|ming)?|below|warns?|warning)\\b",
+        "하향",
+        "하회",
+        "경고"
+      ],
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.9,
+        "customer": 0.2,
+        "peer": 0.9,
+        "sector": 0.5
+      }
+    },
+    "customer_capex": {
+      "label": "고객사 설비투자(CapEx)",
+      "base": 0.55,
+      "move_pct": 3.5,
+      "half_life_h": 240,
+      "prior": 1.3,
+      "patterns": {
+        "en": [
+          "\\bcapex\\b",
+          "\\bcapital (expenditures?|spending)\\b",
+          "\\b(AI|data ?center|infrastructure)\\s+(spending|investment|buildout|build-out)\\b",
+          "\\bspend(ing)?\\s+\\$?\\d+\\s*(billion|bn)\\b.*\\b(AI|data ?centers?|chips)\\b",
+          "\\bStargate\\b"
+        ],
+        "ko": [
+          "설비투자",
+          "캐펙스",
+          "CapEx",
+          "CAPEX",
+          "AI 투자",
+          "데이터센터 (투자|증설|건설)",
+          "인프라 투자",
+          "투자 (확대|축소|계획)"
+        ]
+      },
+      "pos_patterns": [
+        "\\b(rais(?:e|es|ed|ing)|boost(?:s|ed|ing)?|increases?|doubles?|triples?|expands?|ramps?|accelerat\\w+|record)\\b",
+        "확대",
+        "상향",
+        "증액",
+        "늘린",
+        "늘려",
+        "2배",
+        "두 배",
+        "사상 최대"
+      ],
+      "neg_patterns": [
+        "\\b(cuts?|slash(?:es|ed|ing)?|pauses?|delays?|scales? back|trim(?:s|med|ming)?|reduc(?:e|es|ed|ing)|cancels?|slows?)\\b",
+        "축소",
+        "삭감",
+        "연기",
+        "보류",
+        "중단",
+        "줄인",
+        "줄여",
+        "속도 조절"
+      ],
+      "transmit": {
+        "self": 1.0,
+        "supplier": 1.0,
+        "customer": 0.1,
+        "peer": 0.3,
+        "sector": 0.5
+      },
+      "self_mixed": true,
+      "_comment": "설비투자를 늘린 당사자는 '혼재'(성장 기대 vs 현금흐름·마진 부담), 공급사는 같은 방향."
+    },
+    "export_control": {
+      "label": "규제·수출통제·관세",
+      "base": 0.65,
+      "move_pct": 4.0,
+      "half_life_h": 240,
+      "default_polarity": -0.6,
+      "prior": 1.2,
+      "patterns": {
+        "en": [
+          "\\bexport (controls?|curbs?|restrictions?|bans?|rules?|licen[cs]es?)\\b",
+          "\\bEntity List\\b",
+          "\\bsanctions?\\b",
+          "\\btariffs?\\b",
+          "\\bSection 232\\b",
+          "\\bCHIPS Act\\b",
+          "\\bsubsid(y|ies)\\b",
+          "\\b(ban|bans|banned|blacklist\\w*)\\b.*\\b(chips?|semiconductors?|sales|exports?)\\b"
+        ],
+        "ko": [
+          "수출 ?통제",
+          "수출 ?규제",
+          "수출 ?제한",
+          "수출 ?금지",
+          "엔티티 리스트",
+          "제재",
+          "관세",
+          "보조금",
+          "반도체법",
+          "칩스법",
+          "규제 (강화|완화)"
+        ]
+      },
+      "pos_patterns": [
+        "\\b(eas(e|es|ed|ing)|lift(s|ed)?|relax\\w*|exempt\\w*|waiver|delay(s|ed)?|pause[sd]?|approv\\w+|grants?|awards?)\\b",
+        "완화",
+        "유예",
+        "면제",
+        "해제",
+        "철회",
+        "허용",
+        "승인",
+        "보조금 (확정|지급|수령)",
+        "\\b(spar(e|es|ed|ing)|exclud(e|es|ed|ing)|carve-?outs?|rolls? back|scrap(s|ped)?|drop(s|ped)?)\\b",
+        "제외",
+        "예외",
+        "\\btrade (deal|agreement|truce|pact)\\b",
+        "\\b(cut|cuts|cutting|lower\\w*|reduc\\w+|slash\\w*)\\b.{0,20}\\btariffs?\\b",
+        "\\btariffs?\\b.{0,20}\\b(cut|cuts|lowered|reduced|removed|rollback)\\b",
+        "관세 ?(인하|철폐|면제|유예)",
+        "무역 ?(합의|협상 타결)",
+        "타결"
+      ],
+      "neg_patterns": [
+        "\\b(tighten\\w*|expand\\w*|broaden\\w*|add(s|ed)?|impos\\w+|blacklist\\w*|hik(?:e|es|ed|ing)|threaten\\w*|escalat\\w+)\\b",
+        "강화",
+        "확대",
+        "부과",
+        "추가",
+        "차단",
+        "조사 착수",
+        "인상"
+      ],
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.5,
+        "customer": 0.3,
+        "peer": 0.7,
+        "sector": 0.6
+      }
+    },
+    "supply_contract": {
+      "label": "수주·공급계약·품질인증",
+      "base": 0.5,
+      "move_pct": 4.0,
+      "half_life_h": 120,
+      "patterns": {
+        "en": [
+          "\\b(supply|supplier) (deal|agreement|contract)\\b",
+          "\\bdesign win\\b",
+          "\\b(wins?|secures?|lands?|signs?)\\b.*\\b(order|contract|deal)\\b",
+          "\\bqualif(y|ies|ied|ication)\\b",
+          "\\blong-term agreement\\b",
+          "\\bpartnership\\b"
+        ],
+        "ko": [
+          "공급 ?계약",
+          "수주",
+          "퀄 ?테스트",
+          "퀄 통과",
+          "품질 ?(인증|테스트)",
+          "납품",
+          "공급 (개시|확대|승인)",
+          "장기공급",
+          "단일판매",
+          "파트너십"
+        ]
+      },
+      "pos_patterns": [
+        "\\b(wins?|secures?|lands?|signs?|pass(es|ed)?|qualif\\w+|approv\\w+)\\b",
+        "통과",
+        "체결",
+        "수주",
+        "승인",
+        "확대",
+        "개시"
+      ],
+      "neg_patterns": [
+        "\\b(loses?|lost|fail(s|ed)?|cancel\\w*|terminat\\w*|delay(s|ed)?)\\b",
+        "탈락",
+        "실패",
+        "해지",
+        "취소",
+        "지연",
+        "불발"
+      ],
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.6,
+        "customer": 0.3,
+        "peer": -0.4,
+        "sector": 0.1
+      },
+      "prior": 1.15,
+      "neg_overrides": true
+    },
+    "product_tech": {
+      "label": "제품·기술",
+      "base": 0.45,
+      "move_pct": 3.0,
+      "half_life_h": 120,
+      "patterns": {
+        "en": [
+          "\\b(launch(es|ed)?|unveil(s|ed)?|announc(es|ed)|debuts?|ships?|mass production|tape-?out)\\b.*\\b(chip|GPU|processor|model|platform|node|memory)\\b",
+          "\\byield(s)?\\b",
+          "\\b(2nm|3nm|1\\.4nm|EUV|CoWoS|HBM4|HBM3E|Blackwell|Rubin)\\b",
+          "\\broadmap\\b"
+        ],
+        "ko": [
+          "양산",
+          "출시",
+          "공개",
+          "수율",
+          "개발 (성공|완료)",
+          "로드맵",
+          "HBM4",
+          "HBM3E",
+          "2나노",
+          "3나노",
+          "블랙웰",
+          "루빈"
+        ]
+      },
+      "pos_patterns": [
+        "\\b(launch\\w*|unveil\\w*|ahead of schedule|breakthrough|improv\\w+|ramp\\w*)\\b",
+        "성공",
+        "개선",
+        "앞당",
+        "세계 최초",
+        "양산 (돌입|개시)",
+        "통과"
+      ],
+      "neg_patterns": [
+        "\\b(delay\\w*|defect\\w*|recall\\w*|overheat\\w*|flaw\\w*|setback|fail\\w*|postpon\\w+)\\b",
+        "지연",
+        "결함",
+        "불량",
+        "리콜",
+        "발열",
+        "차질",
+        "연기"
+      ],
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.5,
+        "customer": 0.3,
+        "peer": -0.3,
+        "sector": 0.15
+      },
+      "neg_overrides": true
+    },
+    "industry_data": {
+      "label": "업황 지표(가격·수출·월매출)",
+      "base": 0.4,
+      "move_pct": 2.5,
+      "half_life_h": 120,
+      "patterns": {
+        "en": [
+          "\\b(DRAM|NAND|memory|chip) (contract |spot )?prices?\\b",
+          "\\bmonthly (sales|revenue)\\b",
+          "\\bchip (exports|sales|shipments)\\b",
+          "\\bsemiconductor (sales|exports|shipments)\\b",
+          "\\bWSTS\\b",
+          "\\bTrendForce\\b"
+        ],
+        "ko": [
+          "(D램|낸드|메모리) ?(고정|현물)?가격",
+          "고정거래가",
+          "현물가",
+          "반도체 수출",
+          "수출입 현황",
+          "월 매출",
+          "업황",
+          "트렌드포스"
+        ]
+      },
+      "pos_patterns": [
+        "\\b(rise[sn]?|rose|surge[sd]?|jump(s|ed)?|climb(s|ed)?|up|increase[sd]?|record|rebound\\w*|tight\\w*|shortage)\\b",
+        "상승",
+        "급등",
+        "증가",
+        "반등",
+        "사상 최대",
+        "호조",
+        "공급 부족",
+        "쇼티지"
+      ],
+      "neg_patterns": [
+        "\\b(fall(s|en)?|fell|drop(s|ped)?|slump\\w*|declin\\w+|down|decrease[sd]?|glut|oversupply|weak\\w*)\\b",
+        "하락",
+        "급락",
+        "감소",
+        "둔화",
+        "부진",
+        "공급 과잉"
+      ],
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.5,
+        "customer": -0.3,
+        "peer": 0.9,
+        "sector": 1.0
+      }
+    },
+    "analyst": {
+      "label": "애널리스트 의견",
+      "base": 0.35,
+      "move_pct": 2.5,
+      "half_life_h": 48,
+      "patterns": {
+        "en": [
+          "\\b(upgrade[sd]?|downgrade[sd]?)\\b",
+          "\\bprice target\\b",
+          "\\b(initiates?|reiterates?|maintains?)\\b.*\\b(coverage|rating|buy|sell|overweight|underweight|outperform)\\b",
+          "\\banalysts?\\b.*\\b(raise|cut|lift|lower)s?\\b"
+        ],
+        "ko": [
+          "목표주가",
+          "목표가",
+          "투자의견",
+          "매수 의견",
+          "커버리지 개시",
+          "리포트"
+        ]
+      },
+      "pos_patterns": [
+        "\\b(upgrade[sd]?|rais(?:e|es|ed|ing)|lift(?:s|ed|ing)?|hik(?:e|es|ed|ing)|boost(?:s|ed|ing)?|overweight|outperform|buy)\\b",
+        "상향",
+        "매수"
+      ],
+      "neg_patterns": [
+        "\\b(downgrade[sd]?|cuts?|lower(?:s|ed|ing)?|trim(?:s|med|ming)?|slash(?:es|ed|ing)?|underweight|underperform|sell)\\b",
+        "하향",
+        "매도",
+        "중립으로"
+      ],
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.1,
+        "customer": 0.0,
+        "peer": 0.2,
+        "sector": 0.1
+      }
+    },
+    "mna": {
+      "label": "인수·합병·지분",
+      "base": 0.7,
+      "move_pct": 7.0,
+      "half_life_h": 48,
+      "patterns": {
+        "en": [
+          "\\b(acquir(e|es|ed|ing)|acquisition|merger|takeover|buyout)\\b",
+          "\\bto buy\\b.*\\bfor \\$",
+          "\\bstake\\b",
+          "\\bspin-?off\\b",
+          "\\bjoint venture\\b"
+        ],
+        "ko": [
+          "인수",
+          "합병",
+          "매각",
+          "지분 (인수|매각|취득|투자)",
+          "분할",
+          "합작"
+        ]
+      },
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.2,
+        "customer": 0.2,
+        "peer": 0.3,
+        "sector": 0.2
+      }
+    },
+    "buyback": {
+      "label": "자사주·배당",
+      "base": 0.4,
+      "move_pct": 3.0,
+      "half_life_h": 240,
+      "default_polarity": 1.0,
+      "patterns": {
+        "en": [
+          "\\b(share |stock )?(buyback|repurchase)s?\\b",
+          "\\bdividend\\b",
+          "\\bshare cancell?ation\\b"
+        ],
+        "ko": [
+          "자사주",
+          "자기주식",
+          "주식 ?소각",
+          "배당",
+          "주주환원",
+          "밸류업"
+        ]
+      },
+      "neg_patterns": [
+        "\\b(cuts?|suspends?|scraps?|halts?)\\b.*\\b(dividend|buyback)\\b",
+        "배당 (축소|중단|삭감)",
+        "자사주 (처분|매각)"
+      ],
+      "pos_patterns": [
+        "\\b(announces?|authoriz\\w+|boost(?:s|ed|ing)?|rais(?:e|es|ed|ing)|expands?|new)\\b",
+        "취득",
+        "매입",
+        "소각",
+        "확대",
+        "증액"
+      ],
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.1,
+        "sector": 0.0
+      },
+      "neg_overrides": true
+    },
+    "issuance": {
+      "label": "증자·사채 발행",
+      "base": 0.55,
+      "move_pct": 5.0,
+      "half_life_h": 72,
+      "default_polarity": -1.0,
+      "patterns": {
+        "en": [
+          "\\b(share|stock|equity) (offering|sale)\\b",
+          "\\bsecondary offering\\b",
+          "\\bconvertible (notes?|bonds?)\\b",
+          "\\bto raise \\$",
+          "\\bconvertible senior notes\\b",
+          "\\bsenior notes\\b",
+          "\\bnotes offering\\b",
+          "\\bpricing of \\$[\\d.,]+\\s*(billion|million)\\b",
+          "\\b(bond|debt) (sale|offering|issuance)\\b",
+          "\\bprices? \\$[\\d.,]+\\s*(billion|million)\\b.{0,30}\\b(notes|bonds|offering)\\b"
+        ],
+        "ko": [
+          "유상증자",
+          "전환사채",
+          "신주인수권",
+          "교환사채",
+          "CB 발행",
+          "BW 발행"
+        ]
+      },
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.05,
+        "sector": 0.0
+      },
+      "prior": 1.3
+    },
+    "litigation": {
+      "label": "소송·조사·제재",
+      "base": 0.45,
+      "move_pct": 3.0,
+      "half_life_h": 120,
+      "default_polarity": -1.0,
+      "patterns": {
+        "en": [
+          "\\b(lawsuit|sues?|sued|litigation|class action)\\b",
+          "\\b(investigation|probe|subpoena|indict\\w+|fraud)\\b",
+          "\\bfined?\\b",
+          "\\bDOJ\\b|\\bFTC\\b|\\bSEC (charges|probe|investigation)\\b",
+          "\\bantitrust\\b"
+        ],
+        "ko": [
+          "소송",
+          "피소",
+          "제소",
+          "검찰",
+          "압수수색",
+          "과징금",
+          "공정위",
+          "조사 착수",
+          "기소",
+          "횡령",
+          "배임",
+          "반독점",
+          "독점 ?(금지|규제)"
+        ]
+      },
+      "pos_patterns": [
+        "\\b(wins?|dismiss\\w+|clear(s|ed)|settle[sd]?|acquit\\w+)\\b",
+        "승소",
+        "무혐의",
+        "기각",
+        "합의"
+      ],
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.05,
+        "customer": 0.05,
+        "peer": 0.1,
+        "sector": 0.05
+      }
+    },
+    "mgmt_change": {
+      "label": "경영진 변동",
+      "base": 0.45,
+      "move_pct": 3.0,
+      "half_life_h": 120,
+      "patterns": {
+        "en": [
+          "\\b(CEO|CFO|chairman|chief executive|chief financial officer)\\b.*\\b(resigns?|steps? down|to leave|departs?|ousted|fired|retires?|named|appoint\\w+|returns?)\\b",
+          "\\b(resigns?|steps? down|ousted)\\b.*\\b(CEO|CFO|chairman)\\b"
+        ],
+        "ko": [
+          "대표이사 (변경|사임|선임|교체)",
+          "CEO (사임|교체|선임|복귀)",
+          "회장 (사임|복귀|구속)",
+          "사장단 인사",
+          "임원 인사"
+        ]
+      },
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.05,
+        "sector": 0.0
+      }
+    },
+    "central_bank": {
+      "label": "중앙은행·통화정책",
+      "base": 0.6,
+      "move_pct": 1.5,
+      "half_life_h": 72,
+      "patterns": {
+        "en": [
+          "\\bFOMC\\b",
+          "\\bFed(eral Reserve)?\\b.*\\b(rate|rates|cut|hike|hold|pause|minutes|statement|decision)\\b",
+          "\\bPowell\\b",
+          "\\bBank of (Korea|Japan)\\b",
+          "\\bBOJ\\b|\\bBOK\\b|\\bECB\\b"
+        ],
+        "ko": [
+          "FOMC",
+          "연준",
+          "파월",
+          "금통위",
+          "통화정책방향",
+          "기준금리",
+          "한국은행 (총재|금리)",
+          "일본은행",
+          "BOJ"
+        ]
+      },
+      "pos_patterns": [
+        "\\b(cuts?|dovish|eas(e|es|ing)|pause[sd]?|lower)\\b",
+        "인하",
+        "비둘기",
+        "완화",
+        "동결"
+      ],
+      "neg_patterns": [
+        "\\b(hik(?:e|es|ed|ing)|hawkish|tighten\\w*|rais(?:e|es|ed|ing) rates|higher for longer)\\b",
+        "인상",
+        "매파",
+        "긴축"
+      ],
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.0,
+        "sector": 0.35
+      }
+    },
+    "macro_release": {
+      "label": "경제지표",
+      "base": 0.55,
+      "move_pct": 1.5,
+      "half_life_h": 48,
+      "patterns": {
+        "en": [
+          "\\b(CPI|PCE|PPI|inflation|nonfarm payrolls|payrolls|jobs report|unemployment rate|jobless claims|GDP|retail sales|ISM|PMI|consumer confidence)\\b"
+        ],
+        "ko": [
+          "소비자물가",
+          "CPI",
+          "PCE",
+          "PPI",
+          "고용지표",
+          "비농업",
+          "실업률",
+          "GDP",
+          "소매판매",
+          "ISM",
+          "PMI",
+          "수출입 ?동향",
+          "무역수지",
+          "경상수지"
+        ]
+      },
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.0,
+        "sector": 0.3
+      }
+    },
+    "fx_rates": {
+      "label": "환율·금리·원자재",
+      "base": 0.45,
+      "move_pct": 1.0,
+      "half_life_h": 48,
+      "patterns": {
+        "en": [
+          "\\b(Treasury|bond) yields?\\b",
+          "\\b10-year\\b",
+          "\\bdollar (index|surges|slides|rallies|weakens|strengthens)\\b",
+          "\\b(won|yen|yuan)\\b.*\\b(dollar|slides|surges|weakens|strengthens|intervention)\\b",
+          "\\boil prices?\\b|\\bcrude\\b"
+        ],
+        "ko": [
+          "환율",
+          "원/달러",
+          "원달러",
+          "원화 (강세|약세|가치)",
+          "달러 (강세|약세)",
+          "국채 ?금리",
+          "국제유가",
+          "외환(시장|당국)",
+          "엔화",
+          "위안화"
+        ]
+      },
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.0,
+        "sector": 0.2
+      }
+    },
+    "geopolitical": {
+      "label": "지정학·정책 리스크",
+      "base": 0.5,
+      "move_pct": 2.0,
+      "half_life_h": 72,
+      "default_polarity": -1.0,
+      "patterns": {
+        "en": [
+          "\\b(war|invasion|missile|airstrike|ceasefire|blockade|coup)\\b",
+          "\\bTaiwan Strait\\b",
+          "\\bgovernment shutdown\\b",
+          "\\bdebt ceiling\\b",
+          "\\bmartial law\\b"
+        ],
+        "ko": [
+          "전쟁",
+          "휴전",
+          "미사일",
+          "공습",
+          "대만 해협",
+          "봉쇄",
+          "셧다운",
+          "계엄",
+          "탄핵"
+        ]
+      },
+      "pos_patterns": [
+        "\\b(ceasefire|truce|peace deal|de-?escalat\\w+|ends?)\\b",
+        "휴전",
+        "종전",
+        "타결",
+        "해제"
+      ],
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.2,
+        "customer": 0.2,
+        "peer": 0.3,
+        "sector": 0.6
+      }
+    },
+    "flow": {
+      "label": "수급·포지션",
+      "base": 0.35,
+      "move_pct": 1.5,
+      "half_life_h": 48,
+      "patterns": {
+        "en": [
+          "\\b(index inclusion|added to the S&P|MSCI (review|rebalanc\\w+))\\b",
+          "\\bshort (interest|squeeze|sellers?)\\b",
+          "\\b(13F|stake)\\b.*\\b(Berkshire|hedge fund|fund)\\b",
+          "\\boptions (expiry|expiration)\\b"
+        ],
+        "ko": [
+          "외국인 (순매수|순매도)",
+          "기관 (순매수|순매도)",
+          "공매도",
+          "MSCI",
+          "지수 편입",
+          "수급",
+          "옵션 만기",
+          "대차잔고"
+        ]
+      },
+      "pos_patterns": [
+        "\\b(inclusion|added|buys?|squeeze)\\b",
+        "순매수",
+        "편입",
+        "매수세"
+      ],
+      "neg_patterns": [
+        "\\b(removed|sells?|dump\\w*|exit(s|ed)?)\\b",
+        "순매도",
+        "편출",
+        "매도세",
+        "공매도 (급증|확대)"
+      ],
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.15,
+        "sector": 0.3
+      }
+    },
+    "insider_buy": {
+      "label": "내부자 장내매수",
+      "base": 0.3,
+      "move_pct": 2.0,
+      "half_life_h": 480,
+      "default_polarity": 1.0,
+      "min_tier": "digest",
+      "note": "본인 검증(stock-alerts): 내부자 매수 추종은 비용 후 단순보유 대비 우위가 확인되지 않음 — 매매 신호가 아니라 맥락 정보.",
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.0,
+        "sector": 0.0
+      },
+      "patterns": {
+        "en": [
+          "\\b(CEO|CFO|COO|CTO|director|insiders?|executives?|chairman|founder)\\b.*\\b(buys?|bought|purchases?|acquires?)\\b.*\\b(shares?|stock)\\b",
+          "\\binsider buy(ing|s)?\\b"
+        ],
+        "ko": [
+          "(임원|대표|회장|사장|부사장|최대주주|오너).*(자사주|주식|지분).*(매수|매입|취득)",
+          "내부자 매수",
+          "장내매수"
+        ]
+      }
+    },
+    "insider_sell": {
+      "label": "내부자 장내매도",
+      "base": 0.25,
+      "move_pct": 1.5,
+      "half_life_h": 480,
+      "default_polarity": -1.0,
+      "note": "사전계획(10b5-1·거래계획보고) 매도는 정보가치가 낮다.",
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.0,
+        "sector": 0.0
+      },
+      "patterns": {
+        "en": [
+          "\\b(CEO|CFO|COO|CTO|director|insiders?|executives?|chairman|founder)\\b.*\\b(sells?|sold|dumps?|unloads?|offloads?)\\b.*\\b(shares?|stock|stake)\\b",
+          "\\binsider sell(ing|s)?\\b"
+        ],
+        "ko": [
+          "(임원|대표|회장|사장|부사장|최대주주|오너).*(주식|지분).*(매도|처분)",
+          "내부자 매도",
+          "장내매도"
+        ]
+      }
+    },
+    "insider_plan": {
+      "label": "내부자 거래계획 사전공시",
+      "base": 0.35,
+      "move_pct": 2.0,
+      "half_life_h": 240,
+      "default_polarity": -0.6,
+      "min_tier": "digest",
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.0,
+        "sector": 0.0
+      }
+    },
+    "ownership_change": {
+      "label": "대량보유·지분 변동",
+      "base": 0.35,
+      "move_pct": 2.0,
+      "half_life_h": 240,
+      "patterns": {
+        "en": [
+          "\\b13D\\b|\\b13G\\b",
+          "\\bactivist\\b"
+        ],
+        "ko": [
+          "대량보유",
+          "5% 이상",
+          "지분 (확대|축소)",
+          "행동주의"
+        ]
+      },
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.0,
+        "sector": 0.0
+      }
+    },
+    "disclosure": {
+      "label": "주요 공시",
+      "base": 0.35,
+      "move_pct": 2.5,
+      "half_life_h": 72,
+      "min_tier": "digest",
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.2,
+        "customer": 0.1,
+        "peer": 0.15,
+        "sector": 0.0
+      }
+    },
+    "price_move": {
+      "label": "주가 급변",
+      "base": 0.5,
+      "move_pct": 2.0,
+      "half_life_h": 12,
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.25,
+        "customer": 0.1,
+        "peer": 0.35,
+        "sector": 0.0
+      }
+    },
+    "volume_spike": {
+      "label": "거래량 급증",
+      "base": 0.4,
+      "move_pct": 2.0,
+      "half_life_h": 12,
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.1,
+        "sector": 0.0
+      }
+    },
+    "level_break": {
+      "label": "52주 신고가·신저가",
+      "base": 0.3,
+      "move_pct": 1.5,
+      "half_life_h": 24,
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.1,
+        "sector": 0.0
+      }
+    },
+    "trend_spike": {
+      "label": "관심도 급증",
+      "base": 0.3,
+      "move_pct": 2.0,
+      "half_life_h": 24,
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.1,
+        "sector": 0.0
+      }
+    },
+    "factor_shock": {
+      "label": "교차자산 급변",
+      "base": 0.45,
+      "move_pct": 1.0,
+      "half_life_h": 24,
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.0,
+        "customer": 0.0,
+        "peer": 0.0,
+        "sector": 0.0
+      }
+    },
+    "general": {
+      "label": "일반 뉴스",
+      "base": 0.15,
+      "move_pct": 1.0,
+      "half_life_h": 24,
+      "transmit": {
+        "self": 1.0,
+        "supplier": 0.15,
+        "customer": 0.1,
+        "peer": 0.15,
+        "sector": 0.2
+      }
+    }
+  },
+  "polarity": {
+    "pos": {
+      "en": [
+        "\\b(beats?|tops?|surges?|soars?|jumps?|rall(y|ies|ied)|rises?|rose|gains?|climbs?|record|upgrade[sd]?|rais(?:e|es|ed|ing)|boost(?:s|ed|ing)?|strong(er)?|outperform\\w*|wins?|approv\\w+|rebound\\w*|bullish|breakthrough|accelerat\\w+)\\b"
+      ],
+      "ko": [
+        "상회",
+        "급등",
+        "상승",
+        "호실적",
+        "서프라이즈",
+        "사상 최대",
+        "상향",
+        "수혜",
+        "호조",
+        "강세",
+        "반등",
+        "흑자",
+        "수주",
+        "승인",
+        "돌파",
+        "신고가",
+        "훈풍",
+        "기대감",
+        "호재",
+        "청신호"
+      ]
+    },
+    "neg": {
+      "en": [
+        "\\b(miss(es|ed)?|falls?|fell|drops?|dropped|plunges?|plunged|slumps?|tumbles?|slides?|slid|sinks?|sank|cuts?|downgrade[sd]?|weak(er|ens)?|warns?|warning|probe|lawsuit|delay(s|ed)?|ban(s|ned)?|halts?|bearish|selloff|sell-off|crash\\w*|fears?|concerns?|slowdown)\\b"
+      ],
+      "ko": [
+        "하회",
+        "급락",
+        "하락",
+        "쇼크",
+        "부진",
+        "하향",
+        "약세",
+        "적자",
+        "우려",
+        "지연",
+        "중단",
+        "제재",
+        "리콜",
+        "손실",
+        "폭락",
+        "신저가",
+        "악재",
+        "경고",
+        "빨간불",
+        "충격",
+        "리스크"
+      ]
+    }
+  },
+  "surprise": {
+    "high": [
+      "\\b(unexpected(ly)?|surprise[sd]?|shock\\w*|record|biggest|largest|first time|stunn\\w+|blowout)\\b",
+      "깜짝",
+      "쇼크",
+      "사상 최대",
+      "사상 처음",
+      "예상 (밖|상회|하회)",
+      "어닝 서프라이즈",
+      "전격",
+      "\\b(doubl\\w+|tripl\\w+|quadrupl\\w+)\\b",
+      "2배",
+      "두 배",
+      "3배",
+      "세 배"
+    ],
+    "low": [
+      "\\b(in[- ]line|as expected|as scheduled|meets? (estimates|expectations)|reiterat\\w+|maintain\\w*)\\b",
+      "부합",
+      "예상대로",
+      "예정대로",
+      "기존 유지"
+    ]
+  },
+  "rumor_markers": {
+    "en": [
+      "\\breportedly\\b",
+      "\\bsources? (say|said|familiar)\\b",
+      "\\bpeople familiar\\b",
+      "\\brumou?rs?\\b",
+      "\\bsaid to\\b",
+      "\\bin talks\\b",
+      "\\bconsidering\\b",
+      "\\bweighs?\\b",
+      "\\bspeculation\\b",
+      "\\bunconfirmed\\b"
+    ],
+    "ko": [
+      "인수설",
+      "매각설",
+      "합병설",
+      "추진설",
+      "논의설",
+      "루머",
+      "소문",
+      "찌라시",
+      "관계자에 따르면",
+      "전해졌다",
+      "알려졌다",
+      "것으로 알려",
+      "검토 중",
+      "풍문"
+    ]
+  },
+  "denial_markers": [
+    "\\b(denies|denied|refutes?|no truth)\\b",
+    "부인",
+    "사실무근",
+    "해명"
+  ],
+  "macro_releases": [
+    {
+      "match": "Nonfarm Payrolls",
+      "country": "United States",
+      "label": "미 비농업 고용",
+      "tier": 1,
+      "sigma": 75000,
+      "sign": 1,
+      "impulse_per_sigma": {
+        "us10y": 5.0,
+        "dxy": 0.25,
+        "usdkrw": 0.2
+      }
+    },
+    {
+      "match": "Unemployment Rate",
+      "country": "United States",
+      "label": "미 실업률",
+      "tier": 1,
+      "sigma": 0.1,
+      "sign": -1,
+      "impulse_per_sigma": {
+        "us10y": 3.0,
+        "dxy": 0.15,
+        "usdkrw": 0.1
+      }
+    },
+    {
+      "match": "Core CPI",
+      "country": "United States",
+      "label": "미 근원 CPI",
+      "tier": 1,
+      "sigma": 0.1,
+      "sign": 1,
+      "impulse_per_sigma": {
+        "us10y": 6.0,
+        "dxy": 0.3,
+        "usdkrw": 0.25,
+        "ndx": -0.6
+      }
+    },
+    {
+      "match": "CPI",
+      "country": "United States",
+      "label": "미 CPI",
+      "tier": 1,
+      "sigma": 0.1,
+      "sign": 1,
+      "impulse_per_sigma": {
+        "us10y": 5.0,
+        "dxy": 0.25,
+        "usdkrw": 0.2,
+        "ndx": -0.5
+      }
+    },
+    {
+      "match": "Core PCE Price Index",
+      "country": "United States",
+      "label": "미 근원 PCE",
+      "tier": 1,
+      "sigma": 0.1,
+      "sign": 1,
+      "impulse_per_sigma": {
+        "us10y": 4.0,
+        "dxy": 0.2,
+        "usdkrw": 0.15,
+        "ndx": -0.4
+      }
+    },
+    {
+      "match": "Fed Interest Rate Decision",
+      "country": "United States",
+      "label": "FOMC 금리 결정",
+      "tier": 1,
+      "sigma": 0.125,
+      "sign": 1,
+      "impulse_per_sigma": {
+        "us10y": 6.0,
+        "dxy": 0.4,
+        "usdkrw": 0.3,
+        "ndx": -0.8
+      }
+    },
+    {
+      "match": "GDP Growth Rate",
+      "country": "United States",
+      "label": "미 GDP 성장률",
+      "tier": 2,
+      "sigma": 0.5,
+      "sign": 1,
+      "impulse_per_sigma": {
+        "us10y": 3.0,
+        "dxy": 0.15
+      }
+    },
+    {
+      "match": "ISM Manufacturing PMI",
+      "country": "United States",
+      "label": "ISM 제조업 PMI",
+      "tier": 2,
+      "sigma": 1.2,
+      "sign": 1,
+      "impulse_per_sigma": {
+        "us10y": 3.0,
+        "dxy": 0.15
+      }
+    },
+    {
+      "match": "ISM Services PMI",
+      "country": "United States",
+      "label": "ISM 서비스업 PMI",
+      "tier": 2,
+      "sigma": 1.5,
+      "sign": 1,
+      "impulse_per_sigma": {
+        "us10y": 3.0,
+        "dxy": 0.15
+      }
+    },
+    {
+      "match": "Retail Sales",
+      "country": "United States",
+      "label": "미 소매판매",
+      "tier": 2,
+      "sigma": 0.4,
+      "sign": 1,
+      "impulse_per_sigma": {
+        "us10y": 3.0,
+        "dxy": 0.15
+      }
+    },
+    {
+      "match": "PPI",
+      "country": "United States",
+      "label": "미 PPI",
+      "tier": 2,
+      "sigma": 0.2,
+      "sign": 1,
+      "impulse_per_sigma": {
+        "us10y": 2.5,
+        "dxy": 0.1
+      }
+    },
+    {
+      "match": "Initial Jobless Claims",
+      "country": "United States",
+      "label": "미 신규 실업수당 청구",
+      "tier": 2,
+      "sigma": 15000,
+      "sign": -1,
+      "impulse_per_sigma": {
+        "us10y": 1.5
+      }
+    },
+    {
+      "match": "Interest Rate Decision",
+      "country": "South Korea",
+      "label": "한은 기준금리 결정",
+      "tier": 1,
+      "sigma": 0.125,
+      "sign": 1,
+      "impulse_per_sigma": {
+        "usdkrw": -0.4
+      }
+    },
+    {
+      "match": "Exports",
+      "country": "South Korea",
+      "label": "한국 수출",
+      "tier": 2,
+      "sigma": 5.0,
+      "sign": 1,
+      "use_previous": true,
+      "impulse_per_sigma": {
+        "usdkrw": -0.15,
+        "kospi": 0.3
+      }
+    },
+    {
+      "match": "Inflation Rate",
+      "country": "South Korea",
+      "label": "한국 소비자물가",
+      "tier": 2,
+      "sigma": 0.2,
+      "sign": 1,
+      "impulse_per_sigma": {
+        "usdkrw": -0.1
+      }
+    },
+    {
+      "match": "GDP Growth Rate",
+      "country": "South Korea",
+      "label": "한국 GDP 성장률",
+      "tier": 2,
+      "sigma": 0.3,
+      "sign": 1,
+      "impulse_per_sigma": {
+        "usdkrw": -0.15,
+        "kospi": 0.3
+      }
+    }
+  ]
+}

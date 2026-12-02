@@ -1,0 +1,190 @@
+<!-- trimmed from a real dart.fss.or.kr/dsac001/mainO.do response for a day with no filings (Saturday) -->
+<table class="tbList" summary="시간,공시대상회사,보고서명,제출인,접수일자,비고 순으로 되어있습니다.">
+		<caption>유가증권시장 목록</caption>
+		<colgroup>
+			<col style="width:7%">
+			<col style="width:24%">
+			<col style="width:auto">
+			<col style="width:13%">
+			<col style="width:11%">
+			<col style="width:8%">
+		</colgroup>
+		<thead>
+			<tr>
+				<th scope="row"><label for="inpSample00">시간</label></th>
+				<th scope="row"><label for="inpSample00">공시대상회사</label></th>
+				<th scope="row"><label for="inpSample00">보고서명</label></th>
+				<th scope="row"><label for="inpSample00">제출인</label></th>
+				<th scope="row"><label for="inpSample00">접수일자</label></th>
+				<th scope="row"><label for="inpSample00">비고</label></th>
+			</tr>
+		</thead>
+				<tbody>
+					<tr>
+						<td class="no_data end" colspan="6" width="100%" height="300px">
+							검색된 자료가 없습니다.
+						</td>
+					</tr>
+				</tbody>
+		<input type="hidden" name="totalCnt" id="totalCnt" value="0">
+	</table>
+</div>
+</div>
+<!--아이콘 정보-->
+<div class="descWrap">
+	<div class="title">법인</div>
+	<ul>
+		<li><span class="tagCom_kospi" title="유가증권시장">유</span>유가증권시장</li>
+		<li><span class="tagCom_kosdaq" title="코스닥시장">코</span>코스닥시장</li>
+		<li><span class="tagCom_konex" title="코넥스시장">넥</span>코넥스시장</li>
+		<li><span class="tagCom_etc" title="기타법인">기</span>기타법인</li>
+	</ul>
+</div>
+<div class="descWrap2">
+	<div class="title">설명</div>
+	<ul>
+		<li><span class="tagCom_jung_other" title="제출 후 정정신고가 있으니 관련 보고서를 참조">정</span>제출 후 정정신고가 있으니 관련 보고서를 참조</li>
+		<li><span class="tagCom_kospi_other" title="한국거래소 유가증권시장본부 소관">유</span>한국거래소 유가증권시장본부 소관</li>
+		<li><span class="tagCom_kosdaq_other" title="본 공시사항은 한국거래소 코스닥시장본부 소관">코</span>한국거래소 코스닥시장본부 소관</li>
+		<li><span class="tagCom_konex_other" title="한국거래소 코넥스시장 소관">넥</span>한국거래소 코넥스시장 소관</li>
+		<li><span class="tagCom_chae_other" title="한국거래소 채권상장법인 공시사항">채</span>한국거래소 채권상장법인 공시사항</li>
+		<li><span class="tagCom_yeon_other" title="연결부분을 포함">연</span>연결부분을 포함</li>
+		<li><span class="tagCom_chul_other" title="철회 보고서">철</span>철회보고서</li>
+		<li><span class="tagCom_gong_other" title="공정거래위원회 소관">공</span>공정거래위원회 소관</li>
+	</ul>
+</div>
+					</div>
+					<!-- MAIN LALYOUT END -->
+				</div>
+				<div id="wingWrap" class="wingWrap">
+<script type="text/javascript">
+$j(document).ready(function() {
+	$j('.btnTop').click(function(){
+		 $j(document).scrollTop(0);
+	});
+	if(onlyWebCssMode != null && onlyWebCssMode == "on"){
+		$j('#onlyWebCssMode').prop('checked', true);
+	}
+});
+function clickUpHistory() {
+	var width = $j('#history').find('li').outerHeight(true);
+	document.getElementById("history").scrollTop = document.getElementById("history").scrollTop - width;
+}
+function clickDownHistory() {
+	var width = $j('#history').find('li').outerHeight(true);
+	document.getElementById("history").scrollTop = document.getElementById("history").scrollTop + width;
+}
+</script>
+<script type="text/javascript">initMoving(document.getElementById("historyContents"), 180, 100, 250);</script>
+<span class="uiCheck">
+	<label for="onlyWebCssMode">창크기변경시 UI고정</label>
+	<input type="checkbox" id="onlyWebCssMode" name="onlyWebCssMode" value="on" />
+</span>
+<div class="title">오늘본문서</div>
+<div class="wingBtn">
+	<div>
+		<!--데이타가 나올때-->
+		<div class="psNumber">
+			(총0건)
+		</div>
+		<div class="btnUp" onclick="clickUpHistory();">
+			<a onclick="clickUpHistory();" title="이전 문서" href="javascript:void(0);">위로</a>
+		</div>
+		<ul  id="history" style="overflow: hidden; ">
+		</ul>
+		<div class="btnDown" onclick="clickDownHistory();">
+			<a onclick="clickDownHistory();" title="다음 문서" href="javascript:void(0);">아래로</a>
+		</div>
+	</div>
+</div>
+<div class="survey">
+	<a class="btnSuvey" href="/dsah004/select.do?no=78&gubun=N&list_no=13" title="FAQ 바로가기"><span>홈페이지<br/>이용관련</span><span>FAQ</span></a>
+</div>
+<div class="valueUp">
+	<a class="btnValueUp" href="https://kind.krx.co.kr/main.do?method=loadInitPage&scrnmode=3" title="기업밸류업 바로가기" target="_blank"><span>VALUE</span><span>-UP</span></br><span>기업밸류업</span><span>통합페이지</span></a>
+</div>
+<a class="btnGuide" onclick="openHelp(100); return false;" href="javascript:void(0);" title="이용가이드 바로가기">이용가이드</a>
+<a class="btnTop" href="javascript:void(0);">위로</a>
+				</div>
+			</div>
+		</div>
+		<!-- BOTTOM LAYOUT START -->
+		<!-- <div id="layoutBottom"> -->
+<script type="text/javascript">
+	function altChange(){
+		var sIndex = document.getElementById("f_select").options.selectedIndex;
+		document.getElementById("go_confirm").alt = document.getElementById("f_select").options[sIndex].text + " 이동";
+		document.getElementById("go_confirm").title = document.getElementById("f_select").options[sIndex].text + " 이동";
+	}
+	function doPrsnInfoPolicy(){
+		var size = getOpenSize(730, 750);
+		var popWin = window.open('/jsp/popup/prsnInfoPolicy.jsp', 'PRSNINFOPOLICY', ''+size+', status=no, scrollbars=yes');
+	   	popWin.focus();
+	}
+	function openBanner(ban_type){
+		xajax.initParameter();
+		xajax.addParameter("ban_type", ban_type);
+		xajax.simpleSend("/banner/count.ax");
+	}
+</script>
+<a class="btnClose" onclick="fn_scrollTop();" href="javascript:void(0);"><div class="mBtnTop">맨위로</div></a>
+<div id="footerBannerWrap">
+	<div id="footerBanner">
+		<div class="leftCont">
+			<ul>
+				<li><a href="https://www.fss.or.kr" target="_blank" title="새창열림"><img src="../images/footer_banner_01.png" alt="금융감독원 바로가기"></a></li>
+				<li><a href="http://www.fsc.go.kr/" target="_blank" title="새창열림"><img src="../images/footer_banner_02.png" alt="금융위원회 바로가기"></a></li>
+				<li><a href="http://www.ftc.go.kr/" target="_blank" title="새창열림"><img src="../images/footer_banner_03.png" alt="공정거래위원회 바로가기"></a></li>
+			</ul>
+		</div>
+		<div class="rightCont">
+			<ul>
+				<li><a href="https://www.fss.or.kr/fss/job/lrgInfoMain/intro.do?menuNo=200485" target="_blank" title="새창열림"><img src="../images/footer_banner_04.png" alt="금융감독법규 바로가기"></a></li>
+				<li><a href="https://www.fss.or.kr/fss/main/contents.do?menuNo=200289" target="_blank" title="새창열림"><img src="../images/footer_banner_05.png" alt="불법금융신고센터 바로가기"></a></li>
+				<li><a href="https://www.fss.or.kr/fss/main/contents.do?menuNo=200427" target="_blank"  title="새창열림"><img src="../images/footer_banner_06.png" alt="금융감독원 회계포탈 바로가기"></a></li>
+			</ul>
+		</div>
+	</div>
+</div>
+<div id="footerWrap">
+	<div id="footer">
+		<div class="logo"><img src="../images/footer_logo.png" alt="풋터 로고"></div>
+		<div class="fnbWrap">
+			<div class="fnb">
+				<ul>
+					<li><a href="/jsp/privacy.jsp" target="_blank" title="개인정보처리방침 새창"><b>개인정보 처리방침</b></a></li>
+					<li><a href="/introduction/content5.do">정보이용시 유의사항</a></li>
+					<li><a href="/introduction/content2.do">보고서정보</a></li>
+					<li><a href="/introduction/content6.do">RSS서비스</a></li>
+				</ul>
+			</div>
+			<div class="copy">
+				<p>서울특별시 영등포구 여의대로 38 대표전화 : 02) 3145-5114</p>
+				<p>Copyright ㉿FINANCIAL SUPERVISORY SERVICE ALL Rights Reserved.</p>
+			</div>
+		</div>
+		<div class="inquiry">
+			<p>홈페이지 이용문의 : (국번없이)1332 (5번-&gt;1번-&gt;1번)</p>
+			<p>기업공시 제도문의 : (국번없이)1332 (5번-&gt;1번-&gt;2,3,4,5번)</p>
+		</div>
+		<div class="footeMark"><img src="../images/footer_mark.png" alt="ISO 20000 인증" title="ISO 20000 인증"></div>
+	</div>
+</div>
+<!-- layer popup wrap -->
+<div id="winCommMsg" style="display:none">
+	<div class="mask" style="display:block"></div>
+	<!-- layer popup wrap -->
+</div>
+		<!-- </div> -->
+		<!-- BOTTOM LAYOUT END -->
+		<script type="text/javascript">
+			$j(document).ready(function() {
+				if( navigator.userAgent.match(/Android|iPhone|iPad/) == null) {
+					$j("#divMobileLink").css("display", "none");
+				} else {
+					$j("#divMobileLink").css("display", "block");
+				}
+			});
+		</script>
+	</body>
+</html

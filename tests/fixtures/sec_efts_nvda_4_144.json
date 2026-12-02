@@ -1,0 +1,52 @@
+{
+ "hits": {
+  "total": {
+   "value": 2,
+   "relation": "eq"
+  },
+  "hits": [
+   {
+    "_id": "0001696841-26-000016:wk-form4_1795470863.xml",
+    "_source": {
+     "ciks": [
+      "0001696841",
+      "0001045810"
+     ],
+     "display_names": [
+      "Teter Timothy S.  (CIK 0001696841)",
+      "NVIDIA CORP  (CIK 0001045810)"
+     ],
+     "form": "4",
+     "adsh": "0001696841-26-000016",
+     "file_date": "2026-11-23",
+     "root_forms": [
+      "4"
+     ],
+     "file_type": "4",
+     "items": []
+    }
+   },
+   {
+    "_id": "0001921094-26-001223:primary_doc.xml",
+    "_source": {
+     "ciks": [
+      "0001045810",
+      "0001696841"
+     ],
+     "display_names": [
+      "NVIDIA CORP  (NVDA)  (CIK 0001045810)",
+      "Teter Timothy S.  (CIK 0001696841)"
+     ],
+     "form": "144",
+     "adsh": "0001921094-26-001223",
+     "file_date": "2026-11-19",
+     "root_forms": [
+      "144"
+     ],
+     "file_type": "144",
+     "items": []
+    }
+   }
+  ]
+ }
+}

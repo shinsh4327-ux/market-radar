@@ -1,0 +1,60 @@
+{
+  "_comment": "2026-11-27 이 맥에서 실제 호출로 확인한 무료·무키 소스만 담았다. tier: 1 공식 / 2 통신·최상위 경제지 / 3 주요 매체 / 4 해설·2차 매체 / 5 커뮤니티·출처 불명.",
+  "rss_feeds": [
+    {"id": "yna_market", "url": "https://www.yna.co.kr/rss/market.xml", "lang": "ko", "publisher": "연합뉴스", "tier": 2},
+    {"id": "yna_economy", "url": "https://www.yna.co.kr/rss/economy.xml", "lang": "ko", "publisher": "연합뉴스", "tier": 2},
+    {"id": "yna_industry", "url": "https://www.yna.co.kr/rss/industry.xml", "lang": "ko", "publisher": "연합뉴스", "tier": 2},
+    {"id": "einfomax_all", "url": "https://news.einfomax.co.kr/rss/allArticle.xml", "lang": "ko", "publisher": "연합인포맥스", "tier": 2, "naive_tz": "Asia/Seoul"},
+    {"id": "edaily_stock", "url": "http://rss.edaily.co.kr/stock_news.xml", "lang": "ko", "publisher": "이데일리", "tier": 3},
+    {"id": "hankyung_finance", "url": "https://www.hankyung.com/feed/finance", "lang": "ko", "publisher": "한국경제", "tier": 3},
+    {"id": "hankyung_intl", "url": "https://www.hankyung.com/feed/international", "lang": "ko", "publisher": "한국경제", "tier": 3},
+    {"id": "hankyung_it", "url": "https://www.hankyung.com/feed/it", "lang": "ko", "publisher": "한국경제", "tier": 3},
+    {"id": "mk_stock", "url": "https://www.mk.co.kr/rss/50200011/", "lang": "ko", "publisher": "매일경제", "tier": 3},
+    {"id": "mk_economy", "url": "https://www.mk.co.kr/rss/30100041/", "lang": "ko", "publisher": "매일경제", "tier": 3},
+    {"id": "sedaily_finance", "url": "https://www.sedaily.com/rss/finance", "lang": "ko", "publisher": "서울경제", "tier": 3},
+    {"id": "thelec", "url": "https://www.thelec.kr/rss/allArticle.xml", "lang": "ko", "publisher": "디일렉", "tier": 3, "naive_tz": "Asia/Seoul"},
+
+    {"id": "cnbc_top", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "lang": "en", "publisher": "CNBC", "tier": 3},
+    {"id": "cnbc_tech", "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html", "lang": "en", "publisher": "CNBC", "tier": 3},
+    {"id": "cnbc_economy", "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html", "lang": "en", "publisher": "CNBC", "tier": 3},
+    {"id": "wsj_markets", "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain", "lang": "en", "publisher": "WSJ", "tier": 2},
+    {"id": "mw_bulletins", "url": "https://feeds.content.dowjones.io/public/rss/mw_bulletins", "lang": "en", "publisher": "MarketWatch", "tier": 3},
+    {"id": "sa_currents", "url": "https://seekingalpha.com/market_currents.xml", "lang": "en", "publisher": "Seeking Alpha News", "tier": 3},
+
+    {"id": "fed_press", "url": "https://www.federalreserve.gov/feeds/press_all.xml", "lang": "en", "publisher": "Federal Reserve", "tier": 1, "hints": ["us10y"], "interval_min": 20},
+    {"id": "fedreg_bis", "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau", "lang": "en", "publisher": "Federal Register (BIS)", "tier": 1, "hints": ["semis"], "event_hint": "export_control", "interval_min": 30},
+    {"id": "nvidia_newsroom", "url": "https://nvidianews.nvidia.com/releases.xml", "lang": "en", "publisher": "NVIDIA Newsroom", "tier": 1, "hints": ["NVDA"], "interval_min": 30},
+    {"id": "bok_press", "url": "https://www.bok.or.kr/portal/bbs/P0000559/news.rss?menuNo=200690", "lang": "ko", "publisher": "한국은행", "tier": 1, "hints": ["usdkrw"], "interval_min": 60}
+  ],
+  "google_news": {
+    "per_asset": true,
+    "window": "1d",
+    "theme_queries": [
+      {"q": "(semiconductor OR chip OR chips) (\"export controls\" OR \"export curbs\" OR \"Entity List\" OR tariff OR tariffs)", "lang": "en", "hints": ["semis"]},
+      {"q": "HBM OR DRAM OR \"memory prices\" OR \"memory chip\"", "lang": "en", "hints": ["memory"]},
+      {"q": "(hyperscaler OR \"AI capex\" OR \"data center spending\" OR \"AI spending\") (capex OR spending OR guidance)", "lang": "en", "hints": ["hyperscaler"]},
+      {"q": "site:reuters.com (Nvidia OR Micron OR \"SK Hynix\" OR Samsung OR TSMC OR Broadcom OR AMD OR ASML)", "lang": "en", "hints": [], "publisher": "Reuters", "tier": 2},
+      {"q": "site:bloomberg.com (Nvidia OR Micron OR \"SK Hynix\" OR Samsung OR TSMC OR Broadcom OR AMD OR ASML)", "lang": "en", "hints": [], "publisher": "Bloomberg", "tier": 2},
+      {"q": "반도체 (수출규제 OR 수출통제 OR 관세 OR 보조금)", "lang": "ko", "hints": ["semis"]},
+      {"q": "intitle:HBM OR intitle:D램 OR intitle:낸드", "lang": "ko", "hints": ["memory"]},
+      {"q": "intitle:반도체 (수출 OR 업황 OR 가격)", "lang": "ko", "hints": ["semis"]},
+      {"q": "intitle:환율 (원달러 OR 원/달러 OR 달러)", "lang": "ko", "hints": ["usdkrw"]},
+      {"q": "intitle:FOMC OR intitle:연준 OR intitle:금통위", "lang": "ko", "hints": ["us10y"]}
+    ]
+  },
+  "yahoo_news": {
+    "queries": {
+      "005930": "Samsung Electronics",
+      "000660": "SK hynix",
+      "042700": "Hanmi Semiconductor"
+    }
+  },
+  "publisher_tiers": {
+    "1": ["federalreserve.gov", "federal reserve", "federalregister.gov", "federal register", "whitehouse.gov", "the white house", "sec.gov", "bis.gov", "treasury.gov", "ustr.gov", "ecb.europa.eu", "nvidia newsroom", "nvidianews.nvidia.com", "investors.micron.com", "news.samsung.com", "samsung newsroom", "news.skhynix.co.kr", "sk hynix newsroom", "한국은행", "금융위원회", "금융감독원", "기획재정부", "산업통상자원부", "한국거래소", "dart", "kind", "globenewswire", "business wire", "businesswire", "pr newswire", "prnewswire"],
+    "2": ["reuters", "bloomberg", "bloomberg.com", "wsj", "the wall street journal", "wall street journal", "dow jones", "financial times", "ft.com", "associated press", "ap news", "nikkei asia", "mt newswires", "연합뉴스", "연합인포맥스", "뉴시스", "뉴스1", "yonhap", "yonhap news agency", "로이터"],
+    "3": ["cnbc", "barron's", "barrons", "marketwatch", "yahoo finance", "the information", "the new york times", "nytimes.com", "the washington post", "the economist", "seeking alpha news", "investor's business daily", "investors.com", "digitimes", "trendforce", "ee times", "tom's hardware", "the korea herald", "korea joongang daily", "businesskorea", "the verge", "techcrunch", "axios", "politico", "fortune", "forbes", "cnn", "bbc", "the guardian", "nbc news", "fox business", "techradar", "ars technica", "wired", "the register", "south china morning post", "한국경제", "매일경제", "서울경제", "머니투데이", "이데일리", "조선비즈", "파이낸셜뉴스", "아시아경제", "헤럴드경제", "조선일보", "중앙일보", "동아일보", "한겨레", "경향신문", "kbs", "kbs 뉴스", "mbc", "mbc 뉴스", "sbs", "sbs 뉴스", "ytn", "연합뉴스tv", "한국경제tv", "디일렉", "전자신문", "지디넷코리아", "zdnet korea", "디지털타임스", "디지털데일리", "sbs biz", "jtbc", "한국일보", "국민일보", "서울신문", "세계일보", "문화일보", "매일경제tv", "더벨", "thebell"],
+    "4": ["the motley fool", "motley fool", "zacks", "zacks investment research", "insider monkey", "gurufocus", "24/7 wall st.", "thestreet", "benzinga", "seeking alpha", "investopedia", "tipranks", "quartz", "business insider", "investing.com", "nasdaq", "marketbeat", "simply wall st", "stocktwits", "finviz", "stock titan", "tradingview", "invezz", "fxstreet", "kiplinger", "뉴스핌", "이투데이", "아주경제", "아이뉴스24", "데일리안", "비즈워치", "글로벌이코노믹", "인포스탁데일리", "브릿지경제", "조세일보", "서울경제tv", "딜사이트", "녹색경제신문", "비즈니스포스트", "뉴데일리", "뉴스토마토", "전자뉴스", "it조선", "블로터", "테크m", "쿠키뉴스", "노컷뉴스", "오마이뉴스", "프레시안", "머니s", "한스경제", "ebn", "뉴스웨이", "프라임경제", "핀포인트뉴스", "초이스경제"],
+    "5": ["coinpedia", "cryptorank", "crypto briefing", "강릉뉴스", "지데일리", "스페셜타임스", "스페셜경제", "제민일보", "재경일보", "파이낸셜포스트", "베타뉴스", "obc 뉴스", "데일리바이트"]
+  },
+  "default_tier": {"en": 4, "ko": 5}
+}

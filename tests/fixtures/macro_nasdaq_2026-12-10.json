@@ -1,0 +1,175 @@
+{
+"data": {
+"asOf": "Fri, Nov 27, 2026",
+"headers": {
+"gmt": "Time",
+"country": "Country",
+"eventName": "Event",
+"actual": "Actual",
+"consensus": "Consensus",
+"previous": "Previous",
+"description": "Description"
+},
+"rows": [
+{
+"gmt": "02:00",
+"country": "Germany",
+"eventName": "German Exports",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "2.0%",
+"description": "Exports of goods and services consist of transactions in goo"
+},
+{
+"gmt": "02:00",
+"country": "Germany",
+"eventName": "German Imports",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "4.2%",
+"description": "Exports free on board (f.o.b.) and Imports cost insurance fr"
+},
+{
+"gmt": "02:00",
+"country": "Germany",
+"eventName": "German Trade Balance",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "15.6B",
+"description": "The Trade Balance measures the difference in worth between e"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Existing Home Sales",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "3.75M",
+"description": ""
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Existing Home Sales",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "-5.5%",
+"description": ""
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Wholesale Inventories",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "0.9%",
+"description": ""
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Wholesale Trade Sales",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "2.8%",
+"description": ""
+},
+{
+"gmt": "11:00",
+"country": "United States",
+"eventName": "Thomson Reuters IPSOS PCSI",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "49.20",
+"description": ""
+},
+{
+"gmt": "11:30",
+"country": "United States",
+"eventName": "Atlanta Fed GDPNow",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "14:00",
+"country": "United States",
+"eventName": "Interest Rate Projection - 1st Yr",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "4.1%",
+"description": ""
+},
+{
+"gmt": "14:00",
+"country": "United States",
+"eventName": "Interest Rate Projection - 2nd Yr",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "3.9%",
+"description": ""
+},
+{
+"gmt": "14:00",
+"country": "United States",
+"eventName": "Interest Rate Projection - 3rd Yr",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "3.6%",
+"description": ""
+},
+{
+"gmt": "14:00",
+"country": "United States",
+"eventName": "Interest Rate Projection - Current",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "4.1%",
+"description": ""
+},
+{
+"gmt": "14:00",
+"country": "United States",
+"eventName": "Interest Rate Projection - Longer",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "3.2%",
+"description": ""
+},
+{
+"gmt": "14:00",
+"country": "United States",
+"eventName": "FOMC Statement",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "14:00",
+"country": "United States",
+"eventName": "Fed Interest Rate Decision",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "4.00%",
+"description": ""
+},
+{
+"gmt": "14:30",
+"country": "United States",
+"eventName": "FOMC Press Conference",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+}
+]
+},
+"message": null,
+"status": {
+"rCode": 200,
+"bCodeMessage": null,
+"developerMessage": null
+}
+}

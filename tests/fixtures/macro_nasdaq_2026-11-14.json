@@ -1,0 +1,184 @@
+{
+"data": {
+"asOf": "Fri, Nov 27, 2026",
+"headers": {
+"gmt": "Time",
+"country": "Country",
+"eventName": "Event",
+"actual": "Actual",
+"consensus": "Consensus",
+"previous": "Previous",
+"description": "Description"
+},
+"rows": [
+{
+"gmt": "01:50",
+"country": "Euro Zone",
+"eventName": "ECB's Elderson Speaks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": "Frank Elderson, member of the Executive Board and Vice-Chair"
+},
+{
+"gmt": "02:00",
+"country": "Germany",
+"eventName": "German WPI",
+"actual": "0.4%",
+"consensus": "0.4%",
+"previous": "1.9%",
+"description": "The Wholesale Price Index (WPI) measures the change in the p"
+},
+{
+"gmt": "02:00",
+"country": "Germany",
+"eventName": "German WPI",
+"actual": "8.8%",
+"consensus": " ",
+"previous": "8.7%",
+"description": "The Wholesale Price Index (WPI) measures the change in the p"
+},
+{
+"gmt": "04:00",
+"country": "United States",
+"eventName": "IEA Monthly Report",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Core PPI",
+"actual": "0.3%",
+"consensus": "0.3%",
+"previous": "0.8%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Core PPI",
+"actual": "5.0%",
+"consensus": "5.0%",
+"previous": "5.0%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "PPI",
+"actual": "0.3%",
+"consensus": "0.4%",
+"previous": "1.4%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "PPI",
+"actual": "6.5%",
+"consensus": "6.6%",
+"previous": "6.3%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "PPI ex. Food/Energy/Transport",
+"actual": "0.5%",
+"consensus": " ",
+"previous": "0.5%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "PPI ex. Food/Energy/Transport",
+"actual": "4.9%",
+"consensus": " ",
+"previous": "5.0%",
+"description": ""
+},
+{
+"gmt": "09:10",
+"country": "United States",
+"eventName": "Fed Collins Speaks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "09:40",
+"country": "United States",
+"eventName": "Fed Logan Speaks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "10:30",
+"country": "United States",
+"eventName": "Natural Gas Storage",
+"actual": "61B",
+"consensus": "65B",
+"previous": "77B",
+"description": ""
+},
+{
+"gmt": "10:50",
+"country": "United States",
+"eventName": "FOMC Member Bowman Speaks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "12:00",
+"country": "United States",
+"eventName": "FOMC Member Daly Speaks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "13:00",
+"country": "United States",
+"eventName": "U.S. Baker Hughes Oil Rig Count",
+"actual": "463",
+"consensus": " ",
+"previous": "463",
+"description": ""
+},
+{
+"gmt": "13:00",
+"country": "United States",
+"eventName": "U.S. Baker Hughes Total Rig Count",
+"actual": "601",
+"consensus": " ",
+"previous": "604",
+"description": ""
+},
+{
+"gmt": "19:00",
+"country": "United States",
+"eventName": "Fed Governor Jefferson Speaks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+}
+]
+},
+"message": null,
+"status": {
+"rCode": 200,
+"bCodeMessage": null,
+"developerMessage": null
+}
+}

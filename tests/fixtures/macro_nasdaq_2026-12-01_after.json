@@ -1,0 +1,220 @@
+{
+"data": {
+"asOf": "Wed, Dec 2, 2026",
+"headers": {
+"gmt": "Time",
+"country": "Country",
+"eventName": "Event",
+"actual": "Actual",
+"consensus": "Consensus",
+"previous": "Previous",
+"description": "Description"
+},
+"rows": [
+{
+"gmt": "24H",
+"country": "Japan",
+"eventName": "Construction Orders",
+"actual": "39.9%",
+"consensus": " ",
+"previous": "-11.1%",
+"description": "Construction Orders number checks with 50 representative con"
+},
+{
+"gmt": "24H",
+"country": "Japan",
+"eventName": "Housing Starts",
+"actual": "-10.0%",
+"consensus": "-6.8%",
+"previous": "-2.7%",
+"description": "Housing starts measures the change in the annualized number "
+},
+{
+"gmt": "01:00",
+"country": "South Africa",
+"eventName": "M3 Money Supply",
+"actual": "7.29%",
+"consensus": " ",
+"previous": "7.93%",
+"description": "The terms M1, M2, M3 refer to the monetary aggregates. Monet"
+},
+{
+"gmt": "09:45",
+"country": "United States",
+"eventName": "Chicago PMI",
+"actual": "57.4",
+"consensus": "54.2",
+"previous": "55.3",
+"description": "The Chicago Purchasing Managers&#039; Index (PMI) determines"
+},
+{
+"gmt": "10:30",
+"country": "United States",
+"eventName": "Dallas Fed Mfg Business Index",
+"actual": "6.8",
+"consensus": "10.2",
+"previous": "13.4",
+"description": "The Dallas Fed conducts the Texas Manufacturing Outlook Surv"
+},
+{
+"gmt": "11:30",
+"country": "United States",
+"eventName": "3-Month Bill Auction",
+"actual": "4.220%",
+"consensus": "4.111%",
+"previous": "4.180%",
+"description": "The figures displayed in the calendar represent the rate on "
+},
+{
+"gmt": "11:30",
+"country": "United States",
+"eventName": "6-Month Bill Auction",
+"actual": "4.370%",
+"consensus": " ",
+"previous": "4.340%",
+"description": "The figures displayed in the calendar represent the rate on "
+},
+{
+"gmt": "15:30",
+"country": "United States",
+"eventName": "CFTC Aluminium speculative net positions",
+"actual": "-2.3K",
+"consensus": " ",
+"previous": "-1.8K",
+"description": "The Commodity Futures Trading Commission's (CFTC) weekly Com"
+},
+{
+"gmt": "15:30",
+"country": "United States",
+"eventName": "CFTC Copper speculative net positions",
+"actual": "9.6K",
+"consensus": " ",
+"previous": "17.8K",
+"description": "The Commodity Futures Trading Commission's (CFTC) weekly Com"
+},
+{
+"gmt": "15:30",
+"country": "United States",
+"eventName": "CFTC Corn speculative net positions",
+"actual": "5.3K",
+"consensus": " ",
+"previous": "79.8K",
+"description": ""
+},
+{
+"gmt": "15:30",
+"country": "United States",
+"eventName": "CFTC Crude Oil speculative net positions",
+"actual": "52.4K",
+"consensus": " ",
+"previous": "63.1K",
+"description": ""
+},
+{
+"gmt": "15:30",
+"country": "United States",
+"eventName": "CFTC Gold speculative net positions",
+"actual": "157.3K",
+"consensus": " ",
+"previous": "166.1K",
+"description": "The Commodity Futures Trading Commission's (CFTC) weekly Com"
+},
+{
+"gmt": "15:30",
+"country": "United States",
+"eventName": "CFTC Nasdaq 100 speculative net positions",
+"actual": "14.4K",
+"consensus": " ",
+"previous": "4.3K",
+"description": ""
+},
+{
+"gmt": "15:30",
+"country": "United States",
+"eventName": "CFTC Natural Gas speculative net positions",
+"actual": "-257.5K",
+"consensus": " ",
+"previous": "-263.0K",
+"description": "The Commodity Futures Trading Commission's (CFTC) weekly Com"
+},
+{
+"gmt": "15:30",
+"country": "United States",
+"eventName": "CFTC S&P 500 speculative net positions",
+"actual": "-52.2K",
+"consensus": " ",
+"previous": "-94.0K",
+"description": "The Commodity Futures Trading Commission's (CFTC) weekly Com"
+},
+{
+"gmt": "15:30",
+"country": "United States",
+"eventName": "CFTC Silver speculative net positions",
+"actual": "15.8K",
+"consensus": " ",
+"previous": "18.3K",
+"description": "The Commodity Futures Trading Commission's (CFTC) weekly Com"
+},
+{
+"gmt": "15:30",
+"country": "United States",
+"eventName": "CFTC Soybeans speculative net positions",
+"actual": "155.7K",
+"consensus": " ",
+"previous": "145.8K",
+"description": ""
+},
+{
+"gmt": "15:30",
+"country": "United States",
+"eventName": "CFTC Wheat speculative net positions",
+"actual": "-64.6K",
+"consensus": " ",
+"previous": "-59.5K",
+"description": ""
+},
+{
+"gmt": "19:00",
+"country": "South Korea",
+"eventName": "Exports",
+"actual": "100.2%",
+"consensus": "96.8%",
+"previous": "93.9%",
+"description": "Exports of goods and services consist of transactions in goo"
+},
+{
+"gmt": "19:00",
+"country": "South Korea",
+"eventName": "Imports",
+"actual": "42.4%",
+"consensus": "38.9%",
+"previous": "36.0%",
+"description": "Exports free on board (f.o.b.) and Imports cost insurance fr"
+},
+{
+"gmt": "19:00",
+"country": "South Korea",
+"eventName": "Trade Balance",
+"actual": "48.61B",
+"consensus": "48.03B",
+"previous": "42.65B",
+"description": "The Trade Balance measures the difference in value between i"
+},
+{
+"gmt": "19:30",
+"country": "South Korea",
+"eventName": "S&P Global South Korea Manufacturing PMI",
+"actual": "52.4",
+"consensus": " ",
+"previous": "51.3",
+"description": "The PMI index measures the activity level of purchasing mana"
+}
+]
+},
+"message": null,
+"status": {
+"rCode": 200,
+"bCodeMessage": null,
+"developerMessage": null
+}
+}

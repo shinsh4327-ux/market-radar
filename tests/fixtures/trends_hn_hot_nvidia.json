@@ -1,0 +1,39 @@
+{
+ "hits": [
+  {
+   "created_at": "2026-11-25T04:31:48Z",
+   "created_at_i": 1795581108,
+   "num_comments": 80,
+   "objectID": "50638503",
+   "points": 355,
+   "story_id": 50638503,
+   "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
+   "url": "https://gpu-demo-gallery.pages.dev/"
+  },
+  {
+   "created_at": "2026-11-24T11:51:05Z",
+   "created_at_i": 1795521065,
+   "num_comments": 167,
+   "objectID": "50626861",
+   "points": 292,
+   "story_id": 50626861,
+   "title": "Who in Washington owns and trades Nvidia stock",
+   "url": "https://www.kadoa.com/congress/insights/trump-nvidia"
+  },
+  {
+   "created_at": "2026-11-23T14:01:23Z",
+   "created_at_i": 1795442483,
+   "num_comments": 4,
+   "objectID": "50611588",
+   "points": 1714,
+   "story_id": 50611588,
+   "title": "Jensen Huang Reinstated as Nvidia CEO",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+  }
+ ],
+ "hitsPerPage": 3,
+ "nbHits": 5,
+ "nbPages": 2,
+ "page": 0,
+ "query": "nvidia"
+}

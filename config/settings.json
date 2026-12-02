@@ -1,0 +1,175 @@
+{
+  "_comment": "개인 설정은 이 파일을 고치지 말고 config/settings.local.json 에 같은 구조로 덮어쓴다(비밀값은 키체인: python3 -m radar setup).",
+  "timezone": "America/New_York",
+  "benchmarks": [
+    "SMH",
+    "QQQ",
+    "SPY",
+    "091160.KS"
+  ],
+  "email": {
+    "enabled": true,
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587,
+    "username": "",
+    "from_name": "마켓 레이더",
+    "to": []
+  },
+  "kakao": {
+    "enabled": true,
+    "redirect_uri": "http://localhost:8765/oauth/kakao",
+    "fallback_link": ""
+  },
+  "telegram": {
+    "enabled": true
+  },
+  "macos_banner": {
+    "enabled": false
+  },
+  "sec": {
+    "_comment": "SEC EDGAR 는 연락처가 든 User-Agent 를 요구한다(예: 'market-radar you@example.com'). 비어 있으면 Form 4 상세 없이 '보고서 접수'만 알린다.",
+    "user_agent": ""
+  },
+  "dart": {
+    "_comment": "OpenDART 키(무료)가 있으면 공식 API로 상세를 읽는다. 없을 때 DART 원문 뷰어를 직접 읽을지 여부(해당 경로는 robots.txt 가 크롤링을 막아 둠 — 본인 판단으로 켠다).",
+    "viewer_fallback": false
+  },
+  "alerts": {
+    "instant_threshold": 65,
+    "digest_threshold": 30,
+    "show_min_score": 20,
+    "instant_min_confidence": 0.5,
+    "instant_max_age_hours": 8,
+    "instant_daily_cap": 8,
+    "cooldown_hours": 1.5,
+    "escalate_delta": 15,
+    "hold_max_hours": 14,
+    "quiet_override_score": 90,
+    "quiet_hours": {
+      "enabled": true,
+      "start": "23:30",
+      "end": "07:00"
+    },
+    "digest_max_items": 12,
+    "digest_max_per_asset": 3,
+    "channels": {
+      "instant": [
+        "email",
+        "kakao",
+        "telegram"
+      ],
+      "digest": [
+        "email",
+        "kakao",
+        "telegram"
+      ]
+    }
+  },
+  "scoring": {
+    "tier_credibility": {
+      "1": 1.0,
+      "2": 0.9,
+      "3": 0.8,
+      "4": 0.55,
+      "5": 0.35
+    },
+    "rumor_penalty": 0.75,
+    "corroboration_base": 0.85,
+    "corroboration_step": 0.15,
+    "corroboration_max": 1.25,
+    "denial_factor": 0.4,
+    "surprise_high": 1.25,
+    "surprise_low": 0.6,
+    "novelty_floor": 0.2,
+    "novelty_lookback_days": 3,
+    "ref_sigma_pct": 2.5,
+    "factor_score_sigma_mult": 1.5,
+    "factor_z_full": 4.0,
+    "beta_min_t": 2.0,
+    "min_score_keep": 8.0,
+    "sector_only_factor": 0.7,
+    "urgent_boost": 1.1
+  },
+  "betas": {
+    "window_days": 120
+  },
+  "cluster": {
+    "similarity": 0.3,
+    "window_hours": 12
+  },
+  "ingest": {
+    "max_age_days": 3
+  },
+  "reactions": {
+    "max_quote_age_min": 90
+  },
+  "market": {
+    "factor_z_min": 2.0,
+    "asset_z_min": 2.0,
+    "rvol_min": 2.5
+  },
+  "collectors": {
+    "rss": {
+      "enabled": true,
+      "interval_min": 5
+    },
+    "google_news": {
+      "enabled": true,
+      "interval_min": 10,
+      "max_age_hours": 30
+    },
+    "yahoo_news": {
+      "enabled": true,
+      "interval_min": 5,
+      "max_age_hours": 48
+    },
+    "quotes": {
+      "enabled": true,
+      "interval_min": 5,
+      "fresh_minutes": 45
+    },
+    "daily_prices": {
+      "enabled": true,
+      "interval_min": 360
+    },
+    "sec_insider": {
+      "enabled": true,
+      "interval_min": 10,
+      "max_detail_fetches": 60,
+      "time_budget_seconds": 45
+    },
+    "kr_disclosure": {
+      "enabled": true,
+      "interval_min": 10
+    },
+    "macro_calendar": {
+      "enabled": true,
+      "interval_min": 10
+    },
+    "kr_exports": {
+      "enabled": true,
+      "interval_min": 60
+    },
+    "trends": {
+      "enabled": true,
+      "interval_min": 30
+    }
+  },
+  "llm": {
+    "_comment": "선택 기능. 즉시 알림 후보에만 2~3문장 해설을 붙인다. engine: none | claude_cli(데스크톱 앱에 든 Claude Code CLI, 구독 사용) | gemini(무료 키).",
+    "engine": "none",
+    "max_calls_per_day": 30
+  },
+  "digest": {
+    "times": [
+      "07:00",
+      "17:30"
+    ],
+    "max_late_hours": 6
+  },
+  "run": {
+    "collect_budget_seconds": 240,
+    "deadline_seconds": 420,
+    "send": true
+  }
+}

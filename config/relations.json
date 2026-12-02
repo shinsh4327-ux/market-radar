@@ -1,0 +1,758 @@
+{
+  "_comment": "customer_of: src 가 dst 의 고객(src 가 dst 제품을 산다). peer: 동종·경쟁(대칭). weight 는 연결 강도 0..1 — 상대 매출·원가에서 차지하는 비중과 뉴스 민감도를 감안한 수기 값이며, 직접 고쳐도 된다.",
+  "relations": [
+    {
+      "src": "NVDA",
+      "dst": "000660",
+      "type": "customer_of",
+      "weight": 0.8,
+      "note": "HBM 주력 공급"
+    },
+    {
+      "src": "NVDA",
+      "dst": "005930",
+      "type": "customer_of",
+      "weight": 0.5,
+      "note": "HBM·파운드리"
+    },
+    {
+      "src": "NVDA",
+      "dst": "MU",
+      "type": "customer_of",
+      "weight": 0.6,
+      "note": "HBM"
+    },
+    {
+      "src": "NVDA",
+      "dst": "TSM",
+      "type": "customer_of",
+      "weight": 0.8,
+      "note": "선단 공정·CoWoS"
+    },
+    {
+      "src": "AMD",
+      "dst": "TSM",
+      "type": "customer_of",
+      "weight": 0.7,
+      "note": "파운드리"
+    },
+    {
+      "src": "AMD",
+      "dst": "005930",
+      "type": "customer_of",
+      "weight": 0.3,
+      "note": "HBM"
+    },
+    {
+      "src": "AMD",
+      "dst": "000660",
+      "type": "customer_of",
+      "weight": 0.3,
+      "note": "HBM"
+    },
+    {
+      "src": "AMD",
+      "dst": "MU",
+      "type": "customer_of",
+      "weight": 0.25,
+      "note": "HBM"
+    },
+    {
+      "src": "AVGO",
+      "dst": "TSM",
+      "type": "customer_of",
+      "weight": 0.6,
+      "note": "맞춤형 AI 칩 생산"
+    },
+    {
+      "src": "AVGO",
+      "dst": "000660",
+      "type": "customer_of",
+      "weight": 0.35,
+      "note": "ASIC용 HBM"
+    },
+    {
+      "src": "AVGO",
+      "dst": "005930",
+      "type": "customer_of",
+      "weight": 0.3,
+      "note": "ASIC용 HBM"
+    },
+    {
+      "src": "AAPL",
+      "dst": "TSM",
+      "type": "customer_of",
+      "weight": 0.7,
+      "note": "A·M 시리즈 칩"
+    },
+    {
+      "src": "AAPL",
+      "dst": "005930",
+      "type": "customer_of",
+      "weight": 0.3,
+      "note": "메모리·디스플레이"
+    },
+    {
+      "src": "AAPL",
+      "dst": "000660",
+      "type": "customer_of",
+      "weight": 0.25,
+      "note": "메모리"
+    },
+    {
+      "src": "AAPL",
+      "dst": "MU",
+      "type": "customer_of",
+      "weight": 0.2,
+      "note": "메모리"
+    },
+    {
+      "src": "AAPL",
+      "dst": "AVGO",
+      "type": "customer_of",
+      "weight": 0.4,
+      "note": "무선 부품"
+    },
+    {
+      "src": "MSFT",
+      "dst": "NVDA",
+      "type": "customer_of",
+      "weight": 0.8,
+      "note": "AI 가속기"
+    },
+    {
+      "src": "GOOGL",
+      "dst": "NVDA",
+      "type": "customer_of",
+      "weight": 0.7,
+      "note": "AI 가속기"
+    },
+    {
+      "src": "AMZN",
+      "dst": "NVDA",
+      "type": "customer_of",
+      "weight": 0.75,
+      "note": "AI 가속기"
+    },
+    {
+      "src": "META",
+      "dst": "NVDA",
+      "type": "customer_of",
+      "weight": 0.8,
+      "note": "AI 가속기"
+    },
+    {
+      "src": "ORCL",
+      "dst": "NVDA",
+      "type": "customer_of",
+      "weight": 0.6,
+      "note": "AI 가속기"
+    },
+    {
+      "src": "OPENAI",
+      "dst": "NVDA",
+      "type": "customer_of",
+      "weight": 0.7,
+      "note": "AI 가속기"
+    },
+    {
+      "src": "TSLA",
+      "dst": "NVDA",
+      "type": "customer_of",
+      "weight": 0.3,
+      "note": "학습용 GPU"
+    },
+    {
+      "src": "MSFT",
+      "dst": "AMD",
+      "type": "customer_of",
+      "weight": 0.45,
+      "note": "서버 CPU·GPU"
+    },
+    {
+      "src": "META",
+      "dst": "AMD",
+      "type": "customer_of",
+      "weight": 0.45,
+      "note": "서버 CPU·GPU"
+    },
+    {
+      "src": "OPENAI",
+      "dst": "AMD",
+      "type": "customer_of",
+      "weight": 0.45,
+      "note": "GPU 공급 계약"
+    },
+    {
+      "src": "ORCL",
+      "dst": "AMD",
+      "type": "customer_of",
+      "weight": 0.35,
+      "note": "GPU"
+    },
+    {
+      "src": "GOOGL",
+      "dst": "AVGO",
+      "type": "customer_of",
+      "weight": 0.8,
+      "note": "TPU 공동 설계"
+    },
+    {
+      "src": "META",
+      "dst": "AVGO",
+      "type": "customer_of",
+      "weight": 0.6,
+      "note": "맞춤형 ASIC"
+    },
+    {
+      "src": "OPENAI",
+      "dst": "AVGO",
+      "type": "customer_of",
+      "weight": 0.5,
+      "note": "맞춤형 ASIC"
+    },
+    {
+      "src": "MSFT",
+      "dst": "000660",
+      "type": "customer_of",
+      "weight": 0.7,
+      "note": "AI 서버 메모리 수요"
+    },
+    {
+      "src": "GOOGL",
+      "dst": "000660",
+      "type": "customer_of",
+      "weight": 0.7,
+      "note": "AI 서버 메모리 수요"
+    },
+    {
+      "src": "AMZN",
+      "dst": "000660",
+      "type": "customer_of",
+      "weight": 0.7,
+      "note": "AI 서버 메모리 수요"
+    },
+    {
+      "src": "META",
+      "dst": "000660",
+      "type": "customer_of",
+      "weight": 0.7,
+      "note": "AI 서버 메모리 수요"
+    },
+    {
+      "src": "ORCL",
+      "dst": "000660",
+      "type": "customer_of",
+      "weight": 0.4,
+      "note": "AI 서버 메모리 수요"
+    },
+    {
+      "src": "OPENAI",
+      "dst": "000660",
+      "type": "customer_of",
+      "weight": 0.5,
+      "note": "스타게이트 메모리"
+    },
+    {
+      "src": "MSFT",
+      "dst": "005930",
+      "type": "customer_of",
+      "weight": 0.55,
+      "note": "AI 서버 메모리 수요"
+    },
+    {
+      "src": "GOOGL",
+      "dst": "005930",
+      "type": "customer_of",
+      "weight": 0.55,
+      "note": "AI 서버 메모리 수요"
+    },
+    {
+      "src": "AMZN",
+      "dst": "005930",
+      "type": "customer_of",
+      "weight": 0.55,
+      "note": "AI 서버 메모리 수요"
+    },
+    {
+      "src": "META",
+      "dst": "005930",
+      "type": "customer_of",
+      "weight": 0.55,
+      "note": "AI 서버 메모리 수요"
+    },
+    {
+      "src": "ORCL",
+      "dst": "005930",
+      "type": "customer_of",
+      "weight": 0.35,
+      "note": "AI 서버 메모리 수요"
+    },
+    {
+      "src": "OPENAI",
+      "dst": "005930",
+      "type": "customer_of",
+      "weight": 0.5,
+      "note": "스타게이트 메모리"
+    },
+    {
+      "src": "TSLA",
+      "dst": "005930",
+      "type": "customer_of",
+      "weight": 0.35,
+      "note": "AI 칩 파운드리"
+    },
+    {
+      "src": "MSFT",
+      "dst": "MU",
+      "type": "customer_of",
+      "weight": 0.7,
+      "note": "AI 서버 메모리 수요"
+    },
+    {
+      "src": "GOOGL",
+      "dst": "MU",
+      "type": "customer_of",
+      "weight": 0.7,
+      "note": "AI 서버 메모리 수요"
+    },
+    {
+      "src": "AMZN",
+      "dst": "MU",
+      "type": "customer_of",
+      "weight": 0.7,
+      "note": "AI 서버 메모리 수요"
+    },
+    {
+      "src": "META",
+      "dst": "MU",
+      "type": "customer_of",
+      "weight": 0.7,
+      "note": "AI 서버 메모리 수요"
+    },
+    {
+      "src": "ORCL",
+      "dst": "MU",
+      "type": "customer_of",
+      "weight": 0.4,
+      "note": "AI 서버 메모리 수요"
+    },
+    {
+      "src": "MSFT",
+      "dst": "TSM",
+      "type": "customer_of",
+      "weight": 0.5,
+      "note": "간접(가속기 생산)"
+    },
+    {
+      "src": "GOOGL",
+      "dst": "TSM",
+      "type": "customer_of",
+      "weight": 0.6,
+      "note": "TPU 생산"
+    },
+    {
+      "src": "AMZN",
+      "dst": "TSM",
+      "type": "customer_of",
+      "weight": 0.5,
+      "note": "자체 칩 생산"
+    },
+    {
+      "src": "META",
+      "dst": "TSM",
+      "type": "customer_of",
+      "weight": 0.5,
+      "note": "간접(가속기 생산)"
+    },
+    {
+      "src": "TSM",
+      "dst": "ASML",
+      "type": "customer_of",
+      "weight": 0.7,
+      "note": "EUV 장비"
+    },
+    {
+      "src": "005930",
+      "dst": "ASML",
+      "type": "customer_of",
+      "weight": 0.5,
+      "note": "EUV 장비"
+    },
+    {
+      "src": "000660",
+      "dst": "ASML",
+      "type": "customer_of",
+      "weight": 0.4,
+      "note": "EUV 장비"
+    },
+    {
+      "src": "MU",
+      "dst": "ASML",
+      "type": "customer_of",
+      "weight": 0.35,
+      "note": "EUV 장비"
+    },
+    {
+      "src": "INTC",
+      "dst": "ASML",
+      "type": "customer_of",
+      "weight": 0.5,
+      "note": "EUV 장비"
+    },
+    {
+      "src": "000660",
+      "dst": "042700",
+      "type": "customer_of",
+      "weight": 0.8,
+      "note": "HBM용 TC본더"
+    },
+    {
+      "src": "MU",
+      "dst": "042700",
+      "type": "customer_of",
+      "weight": 0.5,
+      "note": "HBM용 TC본더"
+    },
+    {
+      "src": "005930",
+      "dst": "AMAT",
+      "type": "customer_of",
+      "weight": 0.4,
+      "note": "전공정 장비"
+    },
+    {
+      "src": "000660",
+      "dst": "AMAT",
+      "type": "customer_of",
+      "weight": 0.35,
+      "note": "전공정 장비"
+    },
+    {
+      "src": "MU",
+      "dst": "AMAT",
+      "type": "customer_of",
+      "weight": 0.35,
+      "note": "전공정 장비"
+    },
+    {
+      "src": "TSM",
+      "dst": "AMAT",
+      "type": "customer_of",
+      "weight": 0.5,
+      "note": "전공정 장비"
+    },
+    {
+      "src": "005930",
+      "dst": "LRCX",
+      "type": "customer_of",
+      "weight": 0.45,
+      "note": "식각 장비"
+    },
+    {
+      "src": "000660",
+      "dst": "LRCX",
+      "type": "customer_of",
+      "weight": 0.4,
+      "note": "식각 장비"
+    },
+    {
+      "src": "MU",
+      "dst": "LRCX",
+      "type": "customer_of",
+      "weight": 0.4,
+      "note": "식각 장비"
+    },
+    {
+      "src": "000660",
+      "dst": "005930",
+      "type": "peer",
+      "weight": 0.7,
+      "note": "메모리 3사"
+    },
+    {
+      "src": "000660",
+      "dst": "MU",
+      "type": "peer",
+      "weight": 0.7,
+      "note": "메모리 3사"
+    },
+    {
+      "src": "005930",
+      "dst": "MU",
+      "type": "peer",
+      "weight": 0.65,
+      "note": "메모리 3사"
+    },
+    {
+      "src": "SNDK",
+      "dst": "MU",
+      "type": "peer",
+      "weight": 0.45,
+      "note": "낸드"
+    },
+    {
+      "src": "SNDK",
+      "dst": "005930",
+      "type": "peer",
+      "weight": 0.35,
+      "note": "낸드"
+    },
+    {
+      "src": "SNDK",
+      "dst": "000660",
+      "type": "peer",
+      "weight": 0.35,
+      "note": "낸드"
+    },
+    {
+      "src": "KIOXIA",
+      "dst": "MU",
+      "type": "peer",
+      "weight": 0.35,
+      "note": "낸드"
+    },
+    {
+      "src": "KIOXIA",
+      "dst": "005930",
+      "type": "peer",
+      "weight": 0.35,
+      "note": "낸드"
+    },
+    {
+      "src": "KIOXIA",
+      "dst": "000660",
+      "type": "peer",
+      "weight": 0.35,
+      "note": "낸드"
+    },
+    {
+      "src": "CXMT",
+      "dst": "005930",
+      "type": "peer",
+      "weight": 0.3,
+      "sign": -1.0,
+      "note": "중국 메모리 추격(경쟁자의 호재는 악재)"
+    },
+    {
+      "src": "CXMT",
+      "dst": "000660",
+      "type": "peer",
+      "weight": 0.3,
+      "sign": -1.0,
+      "note": "중국 메모리 추격(경쟁자의 호재는 악재)"
+    },
+    {
+      "src": "CXMT",
+      "dst": "MU",
+      "type": "peer",
+      "weight": 0.3,
+      "sign": -1.0,
+      "note": "중국 메모리 추격(경쟁자의 호재는 악재)"
+    },
+    {
+      "src": "NVDA",
+      "dst": "AMD",
+      "type": "peer",
+      "weight": 0.5,
+      "note": "AI 가속기·GPU"
+    },
+    {
+      "src": "NVDA",
+      "dst": "AVGO",
+      "type": "peer",
+      "weight": 0.4,
+      "note": "AI 가속기(GPU 대 ASIC)"
+    },
+    {
+      "src": "AMD",
+      "dst": "AVGO",
+      "type": "peer",
+      "weight": 0.3,
+      "note": "AI 가속기"
+    },
+    {
+      "src": "AMD",
+      "dst": "INTC",
+      "type": "peer",
+      "weight": 0.45,
+      "note": "CPU"
+    },
+    {
+      "src": "TSM",
+      "dst": "INTC",
+      "type": "peer",
+      "weight": 0.3,
+      "note": "파운드리"
+    },
+    {
+      "src": "TSM",
+      "dst": "005930",
+      "type": "peer",
+      "weight": 0.3,
+      "note": "파운드리"
+    },
+    {
+      "src": "ASML",
+      "dst": "AMAT",
+      "type": "peer",
+      "weight": 0.5,
+      "note": "반도체 장비"
+    },
+    {
+      "src": "ASML",
+      "dst": "LRCX",
+      "type": "peer",
+      "weight": 0.5,
+      "note": "반도체 장비"
+    },
+    {
+      "src": "AMAT",
+      "dst": "LRCX",
+      "type": "peer",
+      "weight": 0.6,
+      "note": "반도체 장비"
+    },
+    {
+      "src": "042700",
+      "dst": "AMAT",
+      "type": "peer",
+      "weight": 0.2,
+      "note": "반도체 장비"
+    },
+    {
+      "src": "MSFT",
+      "dst": "GOOGL",
+      "type": "peer",
+      "weight": 0.4,
+      "note": "클라우드·AI"
+    },
+    {
+      "src": "MSFT",
+      "dst": "AMZN",
+      "type": "peer",
+      "weight": 0.4,
+      "note": "클라우드"
+    },
+    {
+      "src": "GOOGL",
+      "dst": "AMZN",
+      "type": "peer",
+      "weight": 0.4,
+      "note": "클라우드"
+    },
+    {
+      "src": "META",
+      "dst": "GOOGL",
+      "type": "peer",
+      "weight": 0.45,
+      "note": "디지털 광고"
+    },
+    {
+      "src": "ORCL",
+      "dst": "MSFT",
+      "type": "peer",
+      "weight": 0.3,
+      "note": "클라우드"
+    },
+    {
+      "src": "ORCL",
+      "dst": "AMZN",
+      "type": "peer",
+      "weight": 0.3,
+      "note": "클라우드"
+    },
+    {
+      "src": "ORCL",
+      "dst": "GOOGL",
+      "type": "peer",
+      "weight": 0.3,
+      "note": "클라우드"
+    },
+    {
+      "src": "OPENAI",
+      "dst": "MSFT",
+      "type": "peer",
+      "weight": 0.45,
+      "note": "지분·제휴 관계"
+    },
+    {
+      "src": "OPENAI",
+      "dst": "GOOGL",
+      "type": "peer",
+      "weight": 0.3,
+      "sign": -1.0,
+      "note": "AI 모델 경쟁(경쟁자의 호재는 악재)"
+    },
+    {
+      "src": "AAPL",
+      "dst": "005930",
+      "type": "peer",
+      "weight": 0.2,
+      "note": "스마트폰"
+    },
+    {
+      "src": "MSFT",
+      "dst": "AVGO",
+      "type": "customer_of",
+      "weight": 0.4,
+      "note": "맞춤형 AI 칩·네트워킹"
+    },
+    {
+      "src": "AMZN",
+      "dst": "AVGO",
+      "type": "customer_of",
+      "weight": 0.4,
+      "note": "맞춤형 AI 칩·네트워킹"
+    },
+    {
+      "src": "GOOGL",
+      "dst": "AMD",
+      "type": "customer_of",
+      "weight": 0.35,
+      "note": "서버 CPU·GPU"
+    },
+    {
+      "src": "AMZN",
+      "dst": "AMD",
+      "type": "customer_of",
+      "weight": 0.35,
+      "note": "서버 CPU·GPU"
+    },
+    {
+      "src": "MSFT",
+      "dst": "042700",
+      "type": "customer_of",
+      "weight": 0.3,
+      "note": "간접(HBM 장비 수요)"
+    },
+    {
+      "src": "GOOGL",
+      "dst": "042700",
+      "type": "customer_of",
+      "weight": 0.3,
+      "note": "간접(HBM 장비 수요)"
+    },
+    {
+      "src": "AMZN",
+      "dst": "042700",
+      "type": "customer_of",
+      "weight": 0.3,
+      "note": "간접(HBM 장비 수요)"
+    },
+    {
+      "src": "META",
+      "dst": "042700",
+      "type": "customer_of",
+      "weight": 0.3,
+      "note": "간접(HBM 장비 수요)"
+    },
+    {
+      "src": "NVDA",
+      "dst": "042700",
+      "type": "customer_of",
+      "weight": 0.5,
+      "note": "간접(HBM 수요 → TC본더)"
+    }
+  ]
+}

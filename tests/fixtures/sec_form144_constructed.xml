@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CONSTRUCTED TEST FIXTURE (not a real filing, not real SEC bytes).
+     Element names and namespaces follow the Form 144 layout recorded in docs/research/us-insider.json
+     (root edgarSubmission, default ns http://www.sec.gov/edgar/ownership, com ns http://www.sec.gov/edgar/common).
+     That layout was read through a model-mediated fetch, never from raw bytes, so the exact nesting here is
+     an assumption; the parser therefore matches elements by local name only. Names and numbers are placeholders. -->
+<edgarSubmission xmlns="http://www.sec.gov/edgar/ownership" xmlns:com="http://www.sec.gov/edgar/common">
+    <headerData>
+        <submissionType>144</submissionType>
+    </headerData>
+    <formData>
+        <issuerInfo>
+            <issuerCik>0001045810</issuerCik>
+            <issuerName>NVIDIA CORP</issuerName>
+            <secFileNumber>000-23985</secFileNumber>
+            <nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>Doe Jane Q.</nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>
+            <relationshipsToIssuer>
+                <relationshipToIssuer>Officer</relationshipToIssuer>
+            </relationshipsToIssuer>
+        </issuerInfo>
+        <securitiesInformation>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <brokerOrMarketmakerDetails>
+                <name>Example Brokerage LLC</name>
+            </brokerOrMarketmakerDetails>
+            <noOfUnitsSold>30000</noOfUnitsSold>
+            <aggregateMarketValue>4542782.00</aggregateMarketValue>
+            <noOfUnitsOutstanding>24300000000</noOfUnitsOutstanding>
+            <approxSaleDate>11/19/2026</approxSaleDate>
+            <securitiesExchangeName>NASDAQ</securitiesExchangeName>
+        </securitiesInformation>
+        <securitiesToBeSold>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <acquiredDate>03/18/2020</acquiredDate>
+            <natureOfAcquisitionTransaction>Restricted Stock Units</natureOfAcquisitionTransaction>
+            <amountOfSecuritiesAcquired>30000</amountOfSecuritiesAcquired>
+        </securitiesToBeSold>
+        <securitiesSoldInPast3Months>
+            <saleDate>09/21/2026</saleDate>
+            <amountOfSecuritiesSold>30000</amountOfSecuritiesSold>
+            <grossProceeds>4100000.00</grossProceeds>
+        </securitiesSoldInPast3Months>
+        <remarks></remarks>
+        <noticeSignature>
+            <noticeDate>11/19/2026</noticeDate>
+            <planAdoptionDates>
+                <planAdoptionDate>05/22/2026</planAdoptionDate>
+            </planAdoptionDates>
+        </noticeSignature>
+    </formData>
+</edgarSubmission>

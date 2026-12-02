@@ -1,0 +1,4 @@
+{"status": "000", "message": "정상", "list": [
+ {"rcept_no": "20261120000111", "rcept_dt": "2026-11-20", "corp_code": "00164779", "corp_name": "SK하이닉스", "report_tp": "일반", "repror": "에스케이스퀘어", "stkqy": "146,100,000", "stkqy_irds": "0", "stkrt": "20.07", "stkrt_irds": "0.00", "ctr_stkqy": "0", "ctr_stkrt": "0.00", "report_resn": "-"},
+ {"rcept_no": "20261123000999", "rcept_dt": "2026-11-23", "corp_code": "00164779", "corp_name": "SK하이닉스", "report_tp": "일반", "repror": "가상자산운용", "stkqy": "38,500,000", "stkqy_irds": "7,280,000", "stkrt": "5.45", "stkrt_irds": "1.03", "ctr_stkqy": "0", "ctr_stkrt": "0.00", "report_resn": "단순 장내매수에 따른 보유비율 변동"}
+]}

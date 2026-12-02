@@ -1,0 +1,229 @@
+{
+"data": {
+"asOf": "Fri, Nov 27, 2026",
+"headers": {
+"gmt": "Time",
+"country": "Country",
+"eventName": "Event",
+"actual": "Actual",
+"consensus": "Consensus",
+"previous": "Previous",
+"description": "Description"
+},
+"rows": [
+{
+"gmt": "02:00",
+"country": "United Kingdom",
+"eventName": "Average Earnings ex Bonus",
+"actual": "3.5%",
+"consensus": "3.5%",
+"previous": "3.7%",
+"description": "The Average Earnings Index is an indicator of inflationary p"
+},
+{
+"gmt": "02:00",
+"country": "United Kingdom",
+"eventName": "Average Earnings Index +Bonus",
+"actual": "3.6%",
+"consensus": " ",
+"previous": "3.8%",
+"description": "The Average Earnings Index measures change in the price busi"
+},
+{
+"gmt": "02:00",
+"country": "United Kingdom",
+"eventName": "Claimant Count Change",
+"actual": "33.2K",
+"consensus": "25.4K",
+"previous": "9.8K",
+"description": "Claimant Count Change measures the change in the number of u"
+},
+{
+"gmt": "08:15",
+"country": "United States",
+"eventName": "ADP Employment Change Weekly",
+"actual": "23.80K",
+"consensus": " ",
+"previous": "19.80K",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Core Retail Sales",
+"actual": "0.6%",
+"consensus": "0.4%",
+"previous": "1.1%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Export Price Index",
+"actual": "1.1%",
+"consensus": "0.3%",
+"previous": "2.4%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Import Price Index",
+"actual": "1.1%",
+"consensus": "0.7%",
+"previous": "1.1%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Retail Control",
+"actual": "0.6%",
+"consensus": "0.4%",
+"previous": "0.5%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Retail Sales",
+"actual": "6.82%",
+"consensus": " ",
+"previous": "6.57%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Retail Sales",
+"actual": "0.2%",
+"consensus": "0.1%",
+"previous": "0.8%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Retail Sales Ex Gas/Autos",
+"actual": "0.5%",
+"consensus": " ",
+"previous": "0.5%",
+"description": ""
+},
+{
+"gmt": "08:55",
+"country": "United States",
+"eventName": "Redbook",
+"actual": "9.5%",
+"consensus": " ",
+"previous": "10.1%",
+"description": ""
+},
+{
+"gmt": "09:10",
+"country": "United States",
+"eventName": "Fed Waller Speaks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "09:15",
+"country": "United States",
+"eventName": "Capacity Utilization Rate",
+"actual": "76.4%",
+"consensus": "76.8%",
+"previous": "76.8%",
+"description": ""
+},
+{
+"gmt": "09:15",
+"country": "United States",
+"eventName": "Industrial Production",
+"actual": "-0.4%",
+"consensus": "0.0%",
+"previous": "0.7%",
+"description": ""
+},
+{
+"gmt": "09:15",
+"country": "United States",
+"eventName": "Industrial Production",
+"actual": "2.15%",
+"consensus": " ",
+"previous": "2.14%",
+"description": ""
+},
+{
+"gmt": "09:15",
+"country": "United States",
+"eventName": "Manufacturing Production",
+"actual": "0.3%",
+"consensus": "0.2%",
+"previous": "0.3%",
+"description": ""
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Business Inventories",
+"actual": "0.5%",
+"consensus": "0.5%",
+"previous": "0.4%",
+"description": ""
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "NAHB Housing Market Index",
+"actual": "25",
+"consensus": "29",
+"previous": "29",
+"description": ""
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Retail Inventories Ex Auto",
+"actual": "0.5%",
+"consensus": "0.4%",
+"previous": "0.1%",
+"description": ""
+},
+{
+"gmt": "11:50",
+"country": "United States",
+"eventName": "Atlanta Fed GDPNow",
+"actual": "3.4%",
+"consensus": "3.5%",
+"previous": "3.5%",
+"description": ""
+},
+{
+"gmt": "14:25",
+"country": "United States",
+"eventName": "FOMC Member Williams Speaks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "16:30",
+"country": "United States",
+"eventName": "API Weekly Crude Oil Stock",
+"actual": "5.300M",
+"consensus": "-0.500M",
+"previous": "9.000M",
+"description": ""
+}
+]
+},
+"message": null,
+"status": {
+"rCode": 200,
+"bCodeMessage": null,
+"developerMessage": null
+}
+}

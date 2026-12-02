@@ -1,0 +1,202 @@
+{
+"data": {
+"asOf": "Fri, Nov 27, 2026",
+"headers": {
+"gmt": "Time",
+"country": "Country",
+"eventName": "Event",
+"actual": "Actual",
+"consensus": "Consensus",
+"previous": "Previous",
+"description": "Description"
+},
+"rows": [
+{
+"gmt": "24H",
+"country": "Singapore",
+"eventName": "Retail Sales",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "-1.0%",
+"description": "Retail Sales measure the change in the total value of inflat"
+},
+{
+"gmt": "24H",
+"country": "Singapore",
+"eventName": "Retail Sales",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "1.7%",
+"description": "Retail Sales measure the change in the total value of inflat"
+},
+{
+"gmt": "02:45",
+"country": "France",
+"eventName": "French Industrial Production",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "-0.5%",
+"description": "French Industrial Production measures the change in the tota"
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Average Hourly Earnings",
+"actual": "&nbsp;",
+"consensus": "0.3%",
+"previous": "0.4%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Average Hourly Earnings (YoY)",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "3.1%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Average Weekly Hours",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "34.4",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Government Payrolls",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "6.0K",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Manufacturing Payrolls",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "19K",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Nonfarm Payrolls",
+"actual": "&nbsp;",
+"consensus": "90K",
+"previous": "165K",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Participation Rate",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "61.9%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Private Nonfarm Payrolls",
+"actual": "&nbsp;",
+"consensus": "85K",
+"previous": "159K",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "U6 Unemployment Rate",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "7.9%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Unemployment Rate",
+"actual": "&nbsp;",
+"consensus": "4.1%",
+"previous": "4.1%",
+"description": ""
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Michigan 1-Year Inflation Expectations",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "3.7%",
+"description": ""
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Michigan 5-Year Inflation Expectations",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "3.3%",
+"description": ""
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Michigan Consumer Expectations",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "52.9",
+"description": ""
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Michigan Consumer Sentiment",
+"actual": "&nbsp;",
+"consensus": "51.8",
+"previous": "51.5",
+"description": ""
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Michigan Current Conditions",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "49.4",
+"description": ""
+},
+{
+"gmt": "13:00",
+"country": "United States",
+"eventName": "U.S. Baker Hughes Oil Rig Count",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "470",
+"description": ""
+},
+{
+"gmt": "13:00",
+"country": "United States",
+"eventName": "U.S. Baker Hughes Total Rig Count",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "607",
+"description": ""
+}
+]
+},
+"message": null,
+"status": {
+"rCode": 200,
+"bCodeMessage": null,
+"developerMessage": null
+}
+}

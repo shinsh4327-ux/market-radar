@@ -1,0 +1,247 @@
+{
+"data": {
+"asOf": "Fri, Nov 27, 2026",
+"headers": {
+"gmt": "Time",
+"country": "Country",
+"eventName": "Event",
+"actual": "Actual",
+"consensus": "Consensus",
+"previous": "Previous",
+"description": "Description"
+},
+"rows": [
+{
+"gmt": "24H",
+"country": "Japan",
+"eventName": "Economy Watchers Current Index",
+"actual": "46.1",
+"consensus": "47.1",
+"previous": "47.0",
+"description": "The Economy Watchers Current Index measures the current mood"
+},
+{
+"gmt": "01:30",
+"country": "France",
+"eventName": "French Unemployment Rate",
+"actual": "8.2%",
+"consensus": "8.4%",
+"previous": "8.3%",
+"description": "The Unemployment rate measures the percentage of the total w"
+},
+{
+"gmt": "03:30",
+"country": "United Kingdom",
+"eventName": "BoE Breeden Speaks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "04:00",
+"country": "United States",
+"eventName": "Fed Waller Speaks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "06:00",
+"country": "United States",
+"eventName": "NFIB Small Business Optimism",
+"actual": "97.8",
+"consensus": "98.0",
+"previous": "97.9",
+"description": ""
+},
+{
+"gmt": "08:14",
+"country": "United States",
+"eventName": "ADP Employment Change Weekly",
+"actual": "19.50K",
+"consensus": " ",
+"previous": "16.80K",
+"description": ""
+},
+{
+"gmt": "08:15",
+"country": "United States",
+"eventName": "ADP Employment Change Weekly",
+"actual": "19.80K",
+"consensus": " ",
+"previous": "19.50K",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Core CPI",
+"actual": "0.3%",
+"consensus": "0.2%",
+"previous": "0.3%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Core CPI Index",
+"actual": "339.90",
+"consensus": " ",
+"previous": "338.90",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "CPI",
+"actual": "0.4%",
+"consensus": "0.3%",
+"previous": "0.6%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "CPI Index, n.s.a.",
+"actual": "337.51",
+"consensus": "337.02",
+"previous": "336.94",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "CPI Index, s.a",
+"actual": "337.48",
+"consensus": " ",
+"previous": "336.30",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "CPI, n.s.a",
+"actual": "0.17%",
+"consensus": " ",
+"previous": "0.59%",
+"description": ""
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Real Earnings",
+"actual": "0.0%",
+"consensus": " ",
+"previous": "-0.4%",
+"description": ""
+},
+{
+"gmt": "08:55",
+"country": "United States",
+"eventName": "Redbook",
+"actual": "10.1%",
+"consensus": "9.3%",
+"previous": "10.4%",
+"description": ""
+},
+{
+"gmt": "09:35",
+"country": "United States",
+"eventName": "Fed Logan Speaks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "11:00",
+"country": "United States",
+"eventName": "WASDE Report",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "12:00",
+"country": "United States",
+"eventName": "EIA Short-Term Energy Outlook",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "13:00",
+"country": "United States",
+"eventName": "10-Year Note Auction",
+"actual": "5.020%",
+"consensus": " ",
+"previous": "5.300%",
+"description": ""
+},
+{
+"gmt": "13:00",
+"country": "United States",
+"eventName": "Cleveland CPI",
+"actual": "0.3%",
+"consensus": " ",
+"previous": "0.2%",
+"description": ""
+},
+{
+"gmt": "13:30",
+"country": "United States",
+"eventName": "Fed Schmid Speaks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "15:30",
+"country": "United States",
+"eventName": "FOMC Member Bowman Speaks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+},
+{
+"gmt": "16:30",
+"country": "United States",
+"eventName": "API Weekly Crude Oil Stock",
+"actual": "9.000M",
+"consensus": "-1.000M",
+"previous": "-5.267M",
+"description": ""
+},
+{
+"gmt": "18:00",
+"country": "South Korea",
+"eventName": "Unemployment Rate",
+"actual": "2.5%",
+"consensus": " ",
+"previous": "2.6%",
+"description": ""
+},
+{
+"gmt": "18:30",
+"country": "United States",
+"eventName": "FOMC Member Bowman Speaks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": ""
+}
+]
+},
+"message": null,
+"status": {
+"rCode": 200,
+"bCodeMessage": null,
+"developerMessage": null
+}
+}

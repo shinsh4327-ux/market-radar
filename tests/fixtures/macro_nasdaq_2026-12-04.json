@@ -1,0 +1,229 @@
+{
+"data": {
+"asOf": "Wed, Dec 2, 2026",
+"headers": {
+"gmt": "Time",
+"country": "Country",
+"eventName": "Event",
+"actual": "Actual",
+"consensus": "Consensus",
+"previous": "Previous",
+"description": "Description"
+},
+"rows": [
+{
+"gmt": "24H",
+"country": "India",
+"eventName": "HSBC India Services PMI",
+"actual": "&nbsp;",
+"consensus": "55.3",
+"previous": "55.3",
+"description": "The Indian HSBC Services PMI is compiled by questionnaires s"
+},
+{
+"gmt": "24H",
+"country": "India",
+"eventName": "HSBC Manufacturing & Services PMI",
+"actual": "&nbsp;",
+"consensus": "56.30",
+"previous": "56.30",
+"description": ""
+},
+{
+"gmt": "01:00",
+"country": "Russia",
+"eventName": "S&P Global Services PMI",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "50.1",
+"description": "The Russian HSBC Services PMI is compiled by questionnaires "
+},
+{
+"gmt": "05:30",
+"country": "United States",
+"eventName": "Challenger Job Cuts",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "-71.3%",
+"description": "Challenger Job Cuts measures the change in the number of job"
+},
+{
+"gmt": "05:30",
+"country": "United States",
+"eventName": "Challenger Job Cuts",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "43.994K",
+"description": "Challenger Job Cuts, released by Challenger, Grey &amp; Chri"
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Continuing Jobless Claims",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "1,697K",
+"description": "Continuing Jobless Claims measures the number of unemployed "
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Initial Jobless Claims",
+"actual": "&nbsp;",
+"consensus": "188K",
+"previous": "189K",
+"description": "Initial Jobless Claims measures the number of individuals wh"
+},
+{
+"gmt": "08:30",
+"country": "United States",
+"eventName": "Jobless Claims 4-Week Avg.",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "196.00K",
+"description": "Initial Jobless Claims measures the number of individuals wh"
+},
+{
+"gmt": "09:45",
+"country": "United States",
+"eventName": "S&P Global Composite PMI",
+"actual": "&nbsp;",
+"consensus": "54.6",
+"previous": "54.6",
+"description": "The S&amp;P Global Composite PMI (Purchasing Managers&#039; "
+},
+{
+"gmt": "09:45",
+"country": "United States",
+"eventName": "S&P Global Services PMI",
+"actual": "&nbsp;",
+"consensus": "54.7",
+"previous": "54.7",
+"description": "The Service PMI release is published monthly by Markit Econo"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Durables Excluding Defense",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "0.4%",
+"description": "New orders measure the value of orders received in a given p"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Durables Excluding Transport",
+"actual": "&nbsp;",
+"consensus": "0.5%",
+"previous": "0.5%",
+"description": ""
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Factory Orders",
+"actual": "&nbsp;",
+"consensus": "0.4%",
+"previous": "1.8%",
+"description": "Factory Orders measures the change in the total value of new"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Factory orders ex transportation",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "1.3%",
+"description": "Factory Orders measures the change in the total value of new"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "ISM Non-Manufacturing Business Activity",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "53.8",
+"description": "The Non-Manufacturing ISM Report on Business is based on dat"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "ISM Non-Manufacturing Employment",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "51.4",
+"description": "The Institute of Supply Management (ISM) Non-Manufacturing P"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "ISM Non-Manufacturing New Orders",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "55.9",
+"description": "The Institute of Supply Management (ISM) Non-Manufacturing P"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "ISM Non-Manufacturing PMI",
+"actual": "&nbsp;",
+"consensus": "54.5",
+"previous": "54.5",
+"description": "The Institute of Supply Management (ISM) Non-Manufacturing P"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "ISM Non-Manufacturing Prices",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "73.0",
+"description": "The Institute of Supply Management (ISM) Non-Manufacturing P"
+},
+{
+"gmt": "10:30",
+"country": "United States",
+"eventName": "Natural Gas Storage",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "-24B",
+"description": "The Energy Information Administration (EIA) Natural Gas Stor"
+},
+{
+"gmt": "11:30",
+"country": "United States",
+"eventName": "4-Week Bill Auction",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "4.115%",
+"description": "The figures displayed in the calendar represent the rate on "
+},
+{
+"gmt": "11:30",
+"country": "United States",
+"eventName": "8-Week Bill Auction",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "4.120%",
+"description": "The figures displayed in the calendar represent the rate on "
+},
+{
+"gmt": "16:00",
+"country": "South Korea",
+"eventName": "FX Reserves - USD",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "443.16B",
+"description": "Foreign exchange reserves are only the foreign currency depo"
+}
+]
+},
+"message": null,
+"status": {
+"rCode": 200,
+"bCodeMessage": null,
+"developerMessage": null
+}
+}

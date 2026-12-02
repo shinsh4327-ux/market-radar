@@ -1,0 +1,23 @@
+{
+ "hits": {
+  "hits": [
+   {
+    "_id": "789019",
+    "_source": {
+     "entity": "MICROSOFT CORP (MSFT)",
+     "entity_words": "MICROSOFT CORP (MSFT)",
+     "tickers": "MSFT",
+     "rank": 47369521
+    }
+   },
+   {
+    "_id": "2051974",
+    "_source": {
+     "entity": "Permuto Capital MSFT Trust I",
+     "entity_words": "Permuto Capital MSFT Trust I",
+     "rank": 4139807
+    }
+   }
+  ]
+ }
+}

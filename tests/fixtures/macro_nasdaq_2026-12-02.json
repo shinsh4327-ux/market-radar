@@ -1,0 +1,193 @@
+{
+"data": {
+"asOf": "Wed, Dec 2, 2026",
+"headers": {
+"gmt": "Time",
+"country": "Country",
+"eventName": "Event",
+"actual": "Actual",
+"consensus": "Consensus",
+"previous": "Previous",
+"description": "Description"
+},
+"rows": [
+{
+"gmt": "24H",
+"country": "India",
+"eventName": "HSBC India Manufacturing PMI",
+"actual": "55.7",
+"consensus": "56.0",
+"previous": "54.7",
+"description": "The Purchasing Managers Index (PMI) is a composite indicator"
+},
+{
+"gmt": "00:30",
+"country": "Australia",
+"eventName": "Commodity Prices",
+"actual": "8.1%",
+"consensus": " ",
+"previous": "12.5%",
+"description": "Commodity Prices measures the change in the selling price of"
+},
+{
+"gmt": "01:00",
+"country": "Russia",
+"eventName": "S&P Global Manufacturing PMI",
+"actual": "48.9",
+"consensus": " ",
+"previous": "49.9",
+"description": "The Russian HSBC Manufacturing PMI is a composite indicator "
+},
+{
+"gmt": "08:55",
+"country": "United States",
+"eventName": "Redbook",
+"actual": "13.0%",
+"consensus": " ",
+"previous": "11.3%",
+"description": "The Redbook Index is a sales-weighted of year-over-year same"
+},
+{
+"gmt": "09:45",
+"country": "United States",
+"eventName": "S&P Global Manufacturing PMI",
+"actual": "53.8",
+"consensus": "54.5",
+"previous": "54.9",
+"description": "The Manufacturing Purchasing Managers&#039; Index (PMI) meas"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "Construction Spending",
+"actual": "1.7%",
+"consensus": "0.7%",
+"previous": "-1.2%",
+"description": "The Construction Spending index measures the change in the t"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "FOMC Member Bowman Speaks",
+"actual": "&nbsp;",
+"consensus": " ",
+"previous": "&nbsp;",
+"description": "Michelle W. Bowman took office as a member of the Board of G"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "IBD/TIPP Economic Optimism",
+"actual": "45.4",
+"consensus": "49.3",
+"previous": "48.5",
+"description": "The Investor&#039;s Business Daily (IBD), TechnoMetrica Inst"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "ISM Manufacturing Employment",
+"actual": "54.2",
+"consensus": " ",
+"previous": "52.4",
+"description": "The Institute of Supply Management (ISM) Manufacturing Purch"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "ISM Manufacturing New Orders Index",
+"actual": "56.9",
+"consensus": " ",
+"previous": "55.5",
+"description": "The Manufacturing ISM Report On Business is based on data co"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "ISM Manufacturing PMI",
+"actual": "55.4",
+"consensus": "55.0",
+"previous": "55.5",
+"description": "The Institute of Supply Management (ISM) Manufacturing Purch"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "ISM Manufacturing Prices",
+"actual": "70.2",
+"consensus": "71.4",
+"previous": "75.2",
+"description": "The Institute of Supply Management (ISM) Manufacturing Purch"
+},
+{
+"gmt": "10:00",
+"country": "United States",
+"eventName": "JOLTS Job Openings",
+"actual": "7.739M",
+"consensus": "7.440M",
+"previous": "7.525M",
+"description": "A survey done by the US Bureau of Labor Statistics to help m"
+},
+{
+"gmt": "10:30",
+"country": "United States",
+"eventName": "Dallas Fed Services Revenues",
+"actual": "4.5",
+"consensus": " ",
+"previous": "4.4",
+"description": "survey responses are used to calculate an index for each ind"
+},
+{
+"gmt": "10:30",
+"country": "United States",
+"eventName": "Texas Services Sector Outlook",
+"actual": "-2.1",
+"consensus": " ",
+"previous": "4.0",
+"description": "Survey responses are used to calculate an index for each ind"
+},
+{
+"gmt": "11:30",
+"country": "United States",
+"eventName": "Atlanta Fed GDPNow",
+"actual": "3.1%",
+"consensus": "2.9%",
+"previous": "2.9%",
+"description": "GDPNow is not an official forecast of the Atlanta Fed. Rathe"
+},
+{
+"gmt": "16:30",
+"country": "United States",
+"eventName": "API Weekly Crude Oil Stock",
+"actual": "-1.191M",
+"consensus": "-0.410M",
+"previous": "0.126M",
+"description": "The American Petroleum Institute reports inventory levels of"
+},
+{
+"gmt": "18:00",
+"country": "South Korea",
+"eventName": "CPI",
+"actual": "2.7%",
+"consensus": "2.9%",
+"previous": "2.8%",
+"description": "The Consumer Price Index (CPI) measures the change in the pr"
+},
+{
+"gmt": "18:00",
+"country": "South Korea",
+"eventName": "CPI",
+"actual": "-0.3%",
+"consensus": "-0.2%",
+"previous": "0.2%",
+"description": "The Consumer Price Index (CPI) measures the change in the pr"
+}
+]
+},
+"message": null,
+"status": {
+"rCode": 200,
+"bCodeMessage": null,
+"developerMessage": null
+}
+}

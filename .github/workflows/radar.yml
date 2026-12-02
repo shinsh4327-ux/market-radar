@@ -1,0 +1,45 @@
+# 마켓 레이더 클라우드 실행 (맥이 잠들어 있어도 도는 상시 실행용)
+# 준비: docs/CLOUD.md 참고. 저장소는 반드시 비공개(private)로.
+name: market-radar
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # 30분마다. 한 번에 2~3분(분 단위 올림 과금)이 걸리므로 비공개 저장소 무료 한도를 감안한 값.
+  workflow_dispatch: {}
+concurrency:
+  group: market-radar
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: 상태 복원 (SQLite·카카오 토큰)
+        uses: actions/cache/restore@v4
+        with:
+          path: data
+          key: radar-state-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: radar-state-
+      - name: 실행
+        env:
+          TZ: America/New_York
+          RADAR_SETTINGS_JSON: ${{ secrets.RADAR_SETTINGS_JSON }}
+          RADAR_SMTP_PASSWORD: ${{ secrets.RADAR_SMTP_PASSWORD }}
+          RADAR_TELEGRAM_BOT_TOKEN: ${{ secrets.RADAR_TELEGRAM_BOT_TOKEN }}
+          RADAR_TELEGRAM_CHAT_ID: ${{ secrets.RADAR_TELEGRAM_CHAT_ID }}
+          RADAR_KAKAO_REST_KEY: ${{ secrets.RADAR_KAKAO_REST_KEY }}
+          RADAR_KAKAO_CLIENT_SECRET: ${{ secrets.RADAR_KAKAO_CLIENT_SECRET }}
+          RADAR_KAKAO_TOKENS_JSON: ${{ secrets.RADAR_KAKAO_TOKENS_JSON }}
+          RADAR_DART_API_KEY: ${{ secrets.RADAR_DART_API_KEY }}
+        run: |
+          mkdir -p data
+          python3 -B -m radar run
+          python3 -B -m radar status
+      - name: 상태 저장
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data
+          key: radar-state-${{ github.run_id }}-${{ github.run_attempt }}

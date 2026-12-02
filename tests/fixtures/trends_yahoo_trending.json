@@ -1,0 +1,90 @@
+{
+ "finance": {
+  "result": [
+   {
+    "count": 25,
+    "quotes": [
+     {
+      "symbol": "SNDK"
+     },
+     {
+      "symbol": "ANT"
+     },
+     {
+      "symbol": "TSLA"
+     },
+     {
+      "symbol": "^IXIC"
+     },
+     {
+      "symbol": "NVDA"
+     },
+     {
+      "symbol": "MU"
+     },
+     {
+      "symbol": "SOXL"
+     },
+     {
+      "symbol": "QQQ"
+     },
+     {
+      "symbol": "AMZN"
+     },
+     {
+      "symbol": "AMD"
+     },
+     {
+      "symbol": "AAPL"
+     },
+     {
+      "symbol": "PLTR"
+     },
+     {
+      "symbol": "QCOM"
+     },
+     {
+      "symbol": "^GSPC"
+     },
+     {
+      "symbol": "GOOGL"
+     },
+     {
+      "symbol": "META"
+     },
+     {
+      "symbol": "SPY"
+     },
+     {
+      "symbol": "SPCX"
+     },
+     {
+      "symbol": "GOOG"
+     },
+     {
+      "symbol": "BBAI"
+     },
+     {
+      "symbol": "TQQQ"
+     },
+     {
+      "symbol": "MSFT"
+     },
+     {
+      "symbol": "XP"
+     },
+     {
+      "symbol": "COHR"
+     },
+     {
+      "symbol": "VRTX"
+     }
+    ],
+    "jobTimestamp": 1795799026440,
+    "startInterval": 202611271600,
+    "keyVersion": "v3"
+   }
+  ],
+  "error": null
+ }
+}

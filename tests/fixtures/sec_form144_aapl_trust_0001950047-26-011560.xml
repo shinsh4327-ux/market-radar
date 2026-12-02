@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/ownership" xmlns:ns2="http://www.sec.gov/edgar/common">
+    <headerData>
+        <submissionType>144</submissionType>
+        <filerInfo>
+            <filer>
+                <filerCredentials>
+                    <cik>0002078476</cik>
+                    <ccc>XXXXXXXX</ccc>
+                </filerCredentials>
+            </filer>
+            <liveTestFlag>LIVE</liveTestFlag>
+
+
+
+        </filerInfo>
+    </headerData>
+    <formData>
+        <issuerInfo>
+            <issuerCik>0000320193</issuerCik>
+            <issuerName>APPLE INC.</issuerName>
+            <secFileNumber>001-36743</secFileNumber>
+            <issuerAddress>
+                <ns2:street1>ONE APPLE PARK WAY</ns2:street1>
+                <ns2:city>CUPERTINO</ns2:city>
+                <ns2:stateOrCountry>CA</ns2:stateOrCountry>
+                <ns2:zipCode>95014</ns2:zipCode>
+            </issuerAddress>
+            <issuerContactPhone>(408) 996-1010</issuerContactPhone>
+            <nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>SABIH AND ANDELEEB KHAN 2012 U/A DTD 11/10/2012</nameOfPersonForWhoseAccountTheSecuritiesAreToBeSold>
+            <relationshipsToIssuer>
+                <relationshipToIssuer>Officer</relationshipToIssuer>
+            </relationshipsToIssuer>
+        </issuerInfo>
+        <securitiesInformation>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <brokerOrMarketmakerDetails>
+                <name>Morgan Stanley Smith Barney LLC Executive Financial Services</name>
+                <address>
+                    <ns2:street1>1 New York Plaza</ns2:street1>
+                    <ns2:street2>8th Floor</ns2:street2>
+                    <ns2:city>New York</ns2:city>
+                    <ns2:stateOrCountry>NY</ns2:stateOrCountry>
+                    <ns2:zipCode>10004</ns2:zipCode>
+                </address>
+            </brokerOrMarketmakerDetails>
+            <noOfUnitsSold>55000</noOfUnitsSold>
+            <aggregateMarketValue>19594289.00</aggregateMarketValue>
+            <noOfUnitsOutstanding>14532182000</noOfUnitsOutstanding>
+            <approxSaleDate>11/27/2026</approxSaleDate>
+            <securitiesExchangeName>NASDAQ</securitiesExchangeName>
+        </securitiesInformation>
+        <securitiesToBeSold>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <acquiredDate>10/01/2025</acquiredDate>
+            <natureOfAcquisitionTransaction>Performance Shares</natureOfAcquisitionTransaction>
+            <nameOfPersonfromWhomAcquired>Issuer</nameOfPersonfromWhomAcquired>
+            <isGiftTransaction>N</isGiftTransaction>
+            <amountOfSecuritiesAcquired>43013</amountOfSecuritiesAcquired>
+            <paymentDate>10/01/2025</paymentDate>
+            <natureOfPayment>Not Applicable</natureOfPayment>
+        </securitiesToBeSold>
+        <securitiesToBeSold>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <acquiredDate>10/01/2024</acquiredDate>
+            <natureOfAcquisitionTransaction>Performance Shares</natureOfAcquisitionTransaction>
+            <nameOfPersonfromWhomAcquired>Issuer</nameOfPersonfromWhomAcquired>
+            <isGiftTransaction>N</isGiftTransaction>
+            <amountOfSecuritiesAcquired>11987</amountOfSecuritiesAcquired>
+            <paymentDate>10/01/2024</paymentDate>
+            <natureOfPayment>Not Applicable</natureOfPayment>
+        </securitiesToBeSold>
+        <nothingToReportFlagOnSecuritiesSoldInPast3Months>N</nothingToReportFlagOnSecuritiesSoldInPast3Months>
+        <securitiesSoldInPast3Months>
+            <sellerDetails>
+                <name>SABIH AND ANDELEEB KHAN 2012 U/A DTD 11/10/2012</name>
+                <address>
+                    <ns2:street1>One Apple Park Way</ns2:street1>
+                    <ns2:street2>MS 927-4GC</ns2:street2>
+                    <ns2:city>Cupertino</ns2:city>
+                    <ns2:stateOrCountry>CA</ns2:stateOrCountry>
+                    <ns2:zipCode>95014</ns2:zipCode>
+                </address>
+            </sellerDetails>
+            <securitiesClassTitle>Common</securitiesClassTitle>
+            <saleDate>11/25/2026</saleDate>
+            <amountOfSecuritiesSold>55000</amountOfSecuritiesSold>
+            <grossProceeds>19216010.00</grossProceeds>
+        </securitiesSoldInPast3Months>
+        <noticeSignature>
+            <noticeDate>11/27/2026</noticeDate>
+            <planAdoptionDates/>
+            <signature>/s/ Sabih Khan</signature>
+        </noticeSignature>
+    </formData>
+</edgarSubmission>

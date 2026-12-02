@@ -1,0 +1,142 @@
+{
+ "count": 807,
+ "pages": 9,
+ "current_page": 1,
+ "results": [
+  {
+   "rank": 1,
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "mentions": 305,
+   "upvotes": 967,
+   "rank_24h_ago": 1,
+   "mentions_24h_ago": 321
+  },
+  {
+   "rank": 2,
+   "ticker": "SPY",
+   "name": "SPDR S&amp;P 500 ETF Trust",
+   "mentions": 184,
+   "upvotes": 568,
+   "rank_24h_ago": 2,
+   "mentions_24h_ago": 282
+  },
+  {
+   "rank": 3,
+   "ticker": "QQQ",
+   "name": "Invesco QQQ ETF",
+   "mentions": 102,
+   "upvotes": 203,
+   "rank_24h_ago": 3,
+   "mentions_24h_ago": 135
+  },
+  {
+   "rank": 4,
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "mentions": 56,
+   "upvotes": 103,
+   "rank_24h_ago": 4,
+   "mentions_24h_ago": 75
+  },
+  {
+   "rank": 5,
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "mentions": 50,
+   "upvotes": 133,
+   "rank_24h_ago": 6,
+   "mentions_24h_ago": 46
+  },
+  {
+   "rank": 6,
+   "ticker": "AMD",
+   "name": "AMD",
+   "mentions": 46,
+   "upvotes": 233,
+   "rank_24h_ago": 5,
+   "mentions_24h_ago": 75
+  },
+  {
+   "rank": 8,
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "mentions": 40,
+   "upvotes": 85,
+   "rank_24h_ago": 37,
+   "mentions_24h_ago": 12
+  },
+  {
+   "rank": 12,
+   "ticker": "GOOGL",
+   "name": "Alphabet (Google)",
+   "mentions": 30,
+   "upvotes": 58,
+   "rank_24h_ago": 14,
+   "mentions_24h_ago": 26
+  },
+  {
+   "rank": 13,
+   "ticker": "GOOG",
+   "name": "Alphabet (Google)",
+   "mentions": 29,
+   "upvotes": 69,
+   "rank_24h_ago": 17,
+   "mentions_24h_ago": 17
+  },
+  {
+   "rank": 17,
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "mentions": 22,
+   "upvotes": 48,
+   "rank_24h_ago": 55,
+   "mentions_24h_ago": 7
+  },
+  {
+   "rank": 18,
+   "ticker": "AAPL",
+   "name": "Apple",
+   "mentions": 20,
+   "upvotes": 26,
+   "rank_24h_ago": 12,
+   "mentions_24h_ago": 36
+  },
+  {
+   "rank": 38,
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "mentions": 8,
+   "upvotes": 3,
+   "rank_24h_ago": 31,
+   "mentions_24h_ago": 13
+  },
+  {
+   "rank": 45,
+   "ticker": "ASML",
+   "name": "ASML",
+   "mentions": 7,
+   "upvotes": 11,
+   "rank_24h_ago": 117,
+   "mentions_24h_ago": 2
+  },
+  {
+   "rank": 70,
+   "ticker": "META",
+   "name": "Meta Platforms (Facebook)",
+   "mentions": 5,
+   "upvotes": 7,
+   "rank_24h_ago": 29,
+   "mentions_24h_ago": 19
+  },
+  {
+   "rank": 91,
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "mentions": 3,
+   "upvotes": 2,
+   "rank_24h_ago": 92,
+   "mentions_24h_ago": 5
+  }
+ ]
+}
