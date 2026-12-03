@@ -1,27 +1,84 @@
-# 마켓 레이더 클라우드 실행 (맥이 잠들어 있어도 도는 상시 실행용)
-# 준비: docs/CLOUD.md 참고. 저장소는 반드시 비공개(private)로.
+# 마켓 레이더 클라우드 실행 (맥이 잠들어 있어도 도는 상시 실행용). 준비·운영: docs/CLOUD.md
+#
+# GitHub 의 예약(schedule) 이벤트는 믿을 수 없어서(이 저장소에서는 하루 넘게 한 번도 발생하지 않았다),
+# 실행이 시작될 때마다 "다음 실행"을 스스로 걸어 둔다(연쇄). 다음 실행은 `pacer` 환경의 대기 타이머(약 30분)를
+# 기다린 뒤 돈다. 기다리는 동안에는 러너를 쓰지 않는다.
+#   - pacer 환경과 대기 타이머는 저장소 Settings → Environments 에 있다(공개 저장소 또는 유료 요금제에서만 가능).
+#   - 타이머가 적용되지 않으면(환경이 없거나 타이머가 0) 쉬지 않고 도는 것을 막기 위해 연쇄를 멈춘다.
+#   - 연쇄가 끊기면 보조 예약(아래 cron)이나 맥의 감시(radar/cloudwatch.py), 또는 수동 실행 한 번이 되살린다.
 name: market-radar
 on:
-  schedule:
-    - cron: "13,43 * * * *"   # 30분마다 (비공개 저장소 무료 한도를 감안한 간격)
   workflow_dispatch:
     inputs:
+      chain:
+        description: "연쇄 실행(자동으로 걸리는 실행용). 수동 실행 때는 끈 채로 둔다"
+        type: boolean
+        default: false
       test_notify:
         description: "알림 채널 시험 메시지를 보낸다"
         type: boolean
         default: false
-concurrency:
-  group: market-radar
-  cancel-in-progress: false
+      mark_digest_sent:
+        description: "요약을 보내지 않고 지금까지를 보낸 것으로 표시한다(발송 주체를 맥에서 옮길 때)"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "43 * * * *"   # 보조: 연쇄가 끊겼을 때 되살린다(발생하지 않을 수도 있다)
 permissions:
   contents: read
+  actions: write           # 다음 실행을 거는 데 필요
 jobs:
+  pace:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.chain }}
+    runs-on: ubuntu-latest
+    environment: pacer
+    timeout-minutes: 2
+    steps:
+      - run: echo "대기 끝"
   run:
+    needs: pace
+    if: ${{ !cancelled() && (needs.pace.result == 'success' || needs.pace.result == 'skipped') }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    concurrency:
+      group: market-radar-run
+      cancel-in-progress: false
     steps:
+      - name: 다음 실행 걸어 두기
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IS_CHAIN: ${{ github.event_name == 'workflow_dispatch' && inputs.chain }}
+          MIN_WAIT_SECONDS: ${{ vars.RADAR_MIN_WAIT_SECONDS || '900' }}
+        run: |
+          me="$GITHUB_RUN_ID"
+          if [ "$IS_CHAIN" = "true" ]; then
+            created=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$me" --jq .created_at || true)
+            if [ -n "$created" ]; then
+              waited=$(( $(date +%s) - $(date -d "$created" +%s) ))
+              if [ "$waited" -lt "$MIN_WAIT_SECONDS" ]; then
+                echo "::warning::대기 타이머가 적용되지 않았습니다(${waited}초 만에 시작). 쉬지 않고 도는 것을 막기 위해 연쇄를 멈춥니다. pacer 환경의 wait timer 를 확인하세요."
+                exit 0
+              fi
+            fi
+          fi
+          # 나보다 나중에 만들어졌고 아직 끝나지 않은 실행이 있으면 그 실행이 이어받는다(연쇄가 둘로 갈라지지 않게).
+          younger=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow radar.yml --limit 30 --json databaseId,status \
+            --jq "[.[] | select(.databaseId > $me and .status != \"completed\")] | length" || echo 0)
+          if [ "$younger" != "0" ]; then
+            echo "더 새로운 실행 ${younger}개가 이어받습니다."
+            exit 0
+          fi
+          for i in 1 2 3; do
+            if gh workflow run radar.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f chain=true; then
+              echo "다음 실행을 걸었습니다."
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::warning::다음 실행을 걸지 못했습니다. 보조 예약이나 맥의 감시가 되살릴 때까지 멈춥니다."
       - uses: actions/checkout@v4
-      - name: 상태 복원 (SQLite·카카오 토큰)
+      - name: 상태 복원 (SQLite)
         uses: actions/cache/restore@v4
         with:
           path: data
@@ -38,11 +95,14 @@ jobs:
           RADAR_KAKAO_CLIENT_SECRET: ${{ secrets.RADAR_KAKAO_CLIENT_SECRET }}
           RADAR_KAKAO_TOKENS_JSON: ${{ secrets.RADAR_KAKAO_TOKENS_JSON }}
           RADAR_DART_API_KEY: ${{ secrets.RADAR_DART_API_KEY }}
+          MARK_DIGEST_SENT: ${{ inputs.mark_digest_sent }}
+          TEST_NOTIFY: ${{ inputs.test_notify }}
         run: |
           mkdir -p data
+          if [ "$MARK_DIGEST_SENT" = "true" ]; then python3 -B -m radar digest --mark-sent; fi
           python3 -B -m radar run
           python3 -B -m radar status
-          if [ "${{ inputs.test_notify }}" = "true" ]; then python3 -B -m radar test-notify; fi
+          if [ "$TEST_NOTIFY" = "true" ]; then python3 -B -m radar test-notify; fi
       - name: 상태 저장
         if: always()
         uses: actions/cache/save@v4

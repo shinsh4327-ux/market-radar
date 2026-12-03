@@ -1220,6 +1220,20 @@ class ReactionTests(PipeCase):
 
 # =========================================================================== digest: 예약 시각
 class DueSlotTests(RadarTestCase):
+    def setUp(self) -> None:
+        super().setUp()
+        self.default_late = float(self.cfg.get("digest.max_late_hours"))
+        self.set("digest.max_late_hours", 6)      # 아래 표들은 6시간 기준으로 쓰였다(기본값은 test_settings·test_default 에서 확인)
+
+    def test_default_sends_a_missed_slot_whenever_the_machine_wakes(self) -> None:
+        self.set("digest.max_late_hours", self.default_late)
+        self.sent_at(et(2026, 11, 18, 7, 2))                   # 아침 요약 뒤 17:57부터 잠듦
+        self.assertEqual(self.due(et(2026, 11, 19, 0, 0)), "17:30")     # 자정에 깨어남(6.5시간 늦음) → 보낸다
+        self.assertEqual(self.due(et(2026, 11, 19, 6, 59)), "17:30")    # 다음 슬롯 직전까지 유효
+        self.assertEqual(self.due(et(2026, 11, 19, 7, 0)), "07:00")     # 그 뒤로는 새 슬롯
+        self.sent_at(et(2026, 11, 19, 7, 0))
+        self.assertIsNone(self.due(et(2026, 11, 19, 12, 0)))
+
     def due(self, now: datetime) -> Optional[str]:
         return DG.due_slot(self.cfg, self.store, now)
 
@@ -1228,7 +1242,7 @@ class DueSlotTests(RadarTestCase):
 
     def test_settings(self) -> None:
         self.assertEqual(self.cfg.get("digest.times"), ["07:00", "17:30"])
-        self.assertEqual(float(self.cfg.get("digest.max_late_hours")), 6.0)
+        self.assertEqual(self.default_late, 14.0)
         self.assertEqual(self.cfg.get("timezone"), "America/New_York")
 
     def test_first_run_with_no_last_digest(self) -> None:

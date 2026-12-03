@@ -165,11 +165,18 @@
       "07:00",
       "17:30"
     ],
-    "max_late_hours": 6
+    "max_late_hours": 14
   },
   "run": {
     "collect_budget_seconds": 240,
     "deadline_seconds": 420,
     "send": true
+  },
+  "cloud": {
+    "_comment": "맥에서 클라우드 연쇄 실행을 감시하려면 settings.local.json 에 cloud.repo 를 '소유자/저장소'로 적는다. 비어 있으면 감시하지 않는다.",
+    "repo": "",
+    "workflow": "radar.yml",
+    "check_every_minutes": 30,
+    "max_gap_minutes": 75
   }
 }

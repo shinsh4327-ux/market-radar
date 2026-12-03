@@ -123,6 +123,17 @@ def cmd_run(args: argparse.Namespace, cfg: Config) -> int:
             line += " · (첫 실행: 기존 기사는 알림 없이 기준선으로만 저장)"
         log.info("run %s %s", line, json.dumps(summary.get("collectors", {}), ensure_ascii=False))
         print(line)
+        if not (args.dry_run or args.offline or only):
+            try:
+                from . import cloudwatch
+
+                signal.alarm(0)                       # 여기서부터는 gh 자체 시한(25초×2)만 적용
+                w = cloudwatch.check(cfg, store)
+                if w not in ("off", "skipped", "ok"):
+                    log.warning("cloud watch: %s", w)
+                    print("클라우드 감시: %s" % w)
+            except Exception as e:                    # 감시는 부가 기능 — 실패해도 실행 결과는 그대로
+                log.warning("cloud watch failed: %s", e)
         if args.verbose or args.dry_run:
             print(json.dumps(summary, ensure_ascii=False, indent=2, default=str))
         if args.dry_run:
@@ -240,6 +251,11 @@ def cmd_status(args: argparse.Namespace, cfg: Config) -> int:
     print("SEC User-Agent: %s" % ("설정됨" if (cfg.get("sec.user_agent") or os.environ.get("SEC_USER_AGENT") or secrets.get("sec_user_agent")) else "미설정 (Form 4 상세 꺼짐)"))
     print("OpenDART 키: %s" % ("설정됨" if (secrets.get("dart_api_key") or os.environ.get("DART_API_KEY")) else "미설정 (한국 내부자 거래 상세 꺼짐)"))
     print("마지막 다이제스트: %s" % (store.kv_get("last_digest_at") or "-"))
+    send_on = os.environ.get("RADAR_SEND", "1") != "0" and bool(cfg.get("run.send", True))
+    print("발송: %s" % ("이 기기에서 보냄" if send_on else "꺼짐 (run.send=false — 수집·분석만, 발송은 다른 쪽이 담당)"))
+    if cfg.get("cloud.repo", "") and not os.environ.get("GITHUB_ACTIONS"):
+        print("클라우드 감시: %s · 마지막 확인 %s · 마지막 재시작 %s" % (
+            cfg.get("cloud.repo"), store.kv_get("cloud_watch_at") or "-", store.kv_get("cloud_restarted_at") or "-"))
     plist = os.path.expanduser("~/Library/LaunchAgents/%s.plist" % LABEL)
     print("launchd: %s" % ("등록됨" if os.path.exists(plist) else "미등록 (python3 -m radar install)"))
     store.close()
@@ -252,6 +268,17 @@ def cmd_digest(args: argparse.Namespace, cfg: Config) -> int:
     from .pipeline import Pipeline
 
     store = Store(cfg.db_path)
+    if args.mark_sent:
+        # 발송 주체를 맥↔클라우드로 옮길 때: 다른 쪽이 이미 보낸 요약을 이쪽에서 또 보내지 않도록, 보내지 않고 표시만 한다.
+        now = now_utc()
+        store.kv_set("last_digest_at", to_iso(now))
+        n = store.db.execute(
+            "UPDATE alerts SET status='digested' WHERE status IN ('queued','seeded') AND created_at<?", (to_iso(now),)
+        ).rowcount
+        store.commit()
+        store.close()
+        print("요약을 보내지 않고 지금까지를 보낸 것으로 표시했습니다(대기 중이던 %d행)." % n)
+        return 0
     pipe = Pipeline(cfg, store)
     res = send_digest(pipe, None if args.dry_run else Notifier(cfg, store), title=args.title, hours=args.hours, dry_run=args.dry_run)
     if args.dry_run:
@@ -594,6 +621,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     p.add_argument("--dry-run", action="store_true")
     p.add_argument("--hours", type=float, default=None)
     p.add_argument("--title", default=None)
+    p.add_argument("--mark-sent", action="store_true", help="보내지 않고 지금까지를 보낸 것으로 표시(발송 주체를 옮길 때)")
     sub.add_parser("status")
     p = sub.add_parser("top")
     p.add_argument("--hours", type=float, default=24)

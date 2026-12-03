@@ -35,8 +35,9 @@ def due_slot(cfg: Any, store: Any, now: Optional[datetime] = None) -> Optional[s
     slot_dt, name = best
     if last_dt is not None and last_dt >= slot_dt:
         return None
-    # 너무 오래된 슬롯(6시간 초과)은 건너뛴다 — 다음 슬롯에서 한꺼번에 보낸다.
-    if local - slot_dt > timedelta(hours=float(cfg.get("digest.max_late_hours", 6))):
+    # 놓친 슬롯은 깨어난 뒤 첫 실행에서 보낸다. 기본 14시간이면 다음 슬롯이 올 때까지(최대 13.5시간) 항상 유효하다.
+    # 그보다 오래된 슬롯만 건너뛴다(값을 줄이면 늦은 요약을 생략하고 다음 슬롯에서 한꺼번에 보낸다).
+    if local - slot_dt > timedelta(hours=float(cfg.get("digest.max_late_hours", 14))):
         return None
     return name
 
