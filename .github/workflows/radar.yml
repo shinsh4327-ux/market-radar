@@ -39,7 +39,7 @@ jobs:
     needs: pace
     if: ${{ !cancelled() && (needs.pace.result == 'success' || needs.pace.result == 'skipped') }}
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 50      # 평소 1~3분. 요약 시각 직전 실행은 그 시각까지 최대 31분 기다린다
     concurrency:
       group: market-radar-run
       cancel-in-progress: false
@@ -101,6 +101,9 @@ jobs:
           mkdir -p data
           if [ "$MARK_DIGEST_SENT" = "true" ]; then python3 -B -m radar digest --mark-sent; fi
           python3 -B -m radar run
+          # 요약 시각(07:00·17:30 ET)이 31분 안이면 그때까지 기다렸다가 한 번 더 돌려 제때 보낸다.
+          # (실행 간격이 약 30분이라, 기다리지 않으면 요약이 최대 30분 늦는다.)
+          if python3 -B -m radar wait-slot --within 31; then python3 -B -m radar run; fi
           python3 -B -m radar status
           if [ "$TEST_NOTIFY" = "true" ]; then python3 -B -m radar test-notify; fi
       - name: 상태 저장

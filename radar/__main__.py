@@ -607,6 +607,32 @@ def cmd_uninstall(args: argparse.Namespace, cfg: Config) -> int:
     return 0
 
 
+def cmd_wait_slot(args: argparse.Namespace, cfg: Config) -> int:
+    """다음 요약 시각이 --within 분 안이면 그 시각까지 기다린다. 기다렸으면 0, 기다릴 것이 없으면 3.
+
+    클라우드 워크플로가 `run` 뒤에 부른다: 0이면 `run`을 한 번 더 돌려 요약을 제때 보낸다.
+    """
+    from .digest import next_slot
+
+    send_on = os.environ.get("RADAR_SEND", "1") != "0" and bool(cfg.get("run.send", True))
+    if not send_on:
+        return 3
+    nxt = next_slot(cfg)
+    if nxt is None:
+        return 3
+    slot_dt, name = nxt
+    remaining = (slot_dt - now_utc()).total_seconds()
+    if remaining > float(args.within) * 60:
+        return 3
+    print("%s 요약 시각까지 %d초 기다립니다." % (name, max(0, int(remaining))), flush=True)
+    while True:
+        remaining = (slot_dt - now_utc()).total_seconds()
+        if remaining <= 0:
+            break
+        time.sleep(min(30.0, remaining))
+    return 0
+
+
 def main(argv: Optional[List[str]] = None) -> int:
     ap = argparse.ArgumentParser(prog="radar", description="마켓 레이더")
     ap.add_argument("-v", "--verbose", action="store_true")
@@ -622,6 +648,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     p.add_argument("--hours", type=float, default=None)
     p.add_argument("--title", default=None)
     p.add_argument("--mark-sent", action="store_true", help="보내지 않고 지금까지를 보낸 것으로 표시(발송 주체를 옮길 때)")
+    p = sub.add_parser("wait-slot")
+    p.add_argument("--within", type=float, default=31, help="이 분 안에 요약 시각이 있으면 그때까지 기다린다")
     sub.add_parser("status")
     p = sub.add_parser("top")
     p.add_argument("--hours", type=float, default=24)
@@ -649,7 +677,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     cfg = Config()
     _setup_logging(cfg, args.verbose)
     fn = {
-        "run": cmd_run, "digest": cmd_digest, "status": cmd_status, "top": cmd_top, "explain": cmd_explain, "betas": cmd_betas,
+        "run": cmd_run, "digest": cmd_digest, "wait-slot": cmd_wait_slot, "status": cmd_status, "top": cmd_top, "explain": cmd_explain, "betas": cmd_betas,
         "calibrate": cmd_calibrate, "setup": cmd_setup, "setup-kakao": cmd_setup_kakao, "setup-telegram": cmd_setup_telegram,
         "setup-email": cmd_setup_email, "setup-dart": cmd_setup_dart, "cloud-secrets": cmd_cloud_secrets,
         "test-notify": cmd_test_notify, "install": cmd_install, "uninstall": cmd_uninstall,

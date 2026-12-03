@@ -9,7 +9,7 @@ import os
 import sys
 import types
 import unittest
-from datetime import timedelta
+from datetime import datetime, timedelta, timezone
 from typing import Any, List
 from unittest import mock
 
@@ -18,6 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from tests.helpers import NOON, RadarTestCase  # noqa: E402
 from radar import __main__ as M  # noqa: E402
 from radar import cloudwatch as CW  # noqa: E402
+from radar import digest as DG  # noqa: E402
 from radar.models import to_iso  # noqa: E402
 
 
@@ -133,6 +134,63 @@ class MarkSentTests(RadarTestCase):
         store = Store(self.cfg.db_path)
         self.addCleanup(store.close)
         self.assertIsNotNone(store.kv_get("last_digest_at"))
+
+
+def utc(h: int, mi: int = 0, s: int = 0, day: int = 18) -> datetime:
+    """2026-11-(day) UTC. 그 주 뉴욕은 EST(UTC-5): 07:00 ET = 12:00Z, 17:30 ET = 22:30Z."""
+    return datetime(2026, 11, day, h, mi, s, tzinfo=timezone.utc)
+
+
+class NextSlotTests(RadarTestCase):
+    def nxt(self, now: datetime) -> Any:
+        slot, name = DG.next_slot(self.cfg, now)
+        return slot.astimezone(timezone.utc), name
+
+    def test_picks_the_nearest_future_slot(self) -> None:
+        self.assertEqual(self.nxt(utc(11, 57)), (utc(12, 0), "07:00"))      # 06:57 ET
+        self.assertEqual(self.nxt(utc(12, 0)), (utc(22, 30), "17:30"))      # 정각이면 이미 지난 것 → 다음 슬롯
+        self.assertEqual(self.nxt(utc(22, 29, 59)), (utc(22, 30), "17:30"))
+        self.assertEqual(self.nxt(utc(23, 0)), (utc(12, 0, day=19), "07:00"))   # 저녁 뒤에는 다음 날 아침
+
+    def test_no_slots_configured(self) -> None:
+        self.set("digest.times", [])
+        self.assertIsNone(DG.next_slot(self.cfg, utc(11, 57)))
+
+
+class WaitSlotTests(RadarTestCase):
+    def wait(self, start: datetime, within: float = 31) -> Any:
+        """(종료 코드, 잠든 초 합계). 잠들 때마다 가짜 시계가 그만큼 간다."""
+        clock = {"now": start}
+        slept: List[float] = []
+
+        def fake_sleep(sec: float) -> None:
+            slept.append(sec)
+            clock["now"] += timedelta(seconds=sec)
+
+        out = io.StringIO()
+        with mock.patch.object(M, "now_utc", lambda: clock["now"]), mock.patch.object(DG, "now_utc", lambda: clock["now"]), \
+                mock.patch.object(M.time, "sleep", fake_sleep), contextlib.redirect_stdout(out):
+            rc = M.cmd_wait_slot(argparse.Namespace(within=within), self.cfg)
+        return rc, sum(slept), out.getvalue()
+
+    def test_waits_until_the_slot_when_it_is_near(self) -> None:
+        rc, slept, out = self.wait(utc(11, 57, 30))
+        self.assertEqual((rc, slept), (0, 150.0))
+        self.assertIn("07:00", out)
+        rc, slept, _ = self.wait(utc(22, 0))                 # 17:30 슬롯 30분 전
+        self.assertEqual((rc, slept), (0, 1800.0))
+
+    def test_does_not_wait_when_the_slot_is_far_or_just_passed(self) -> None:
+        self.assertEqual(self.wait(utc(11, 28))[:2], (3, 0))         # 32분 전 → 다음 실행이 맡는다
+        self.assertEqual(self.wait(utc(12, 3))[:2], (3, 0))          # 방금 지남 → 다음 슬롯은 10시간 뒤
+        self.assertEqual(self.wait(utc(11, 57), within=2)[:2], (3, 0))
+
+    def test_does_not_wait_when_this_machine_does_not_send(self) -> None:
+        self.set("run.send", False)
+        self.assertEqual(self.wait(utc(11, 57))[:2], (3, 0))
+        self.set("run.send", True)
+        with mock.patch.dict(os.environ, {"RADAR_SEND": "0"}):
+            self.assertEqual(self.wait(utc(11, 57))[:2], (3, 0))
 
 
 if __name__ == "__main__":

@@ -42,6 +42,25 @@ def due_slot(cfg: Any, store: Any, now: Optional[datetime] = None) -> Optional[s
     return name
 
 
+def next_slot(cfg: Any, now: Optional[datetime] = None) -> Optional[Tuple[datetime, str]]:
+    """다가오는 가장 가까운 예약 시각 (시각, 이름). 예약이 없으면 None.
+
+    클라우드는 약 30분에 한 번만 돌기 때문에, 예약 시각 직전의 실행이 이 값을 보고 그 시각까지 기다렸다가
+    한 번 더 돈다(__main__.cmd_wait_slot). 그러지 않으면 요약이 최대 30분 늦게 나간다.
+    """
+    now = now or now_utc()
+    local = now.astimezone(user_tz(cfg))
+    best: Optional[Tuple[datetime, str]] = None
+    for t in cfg.get("digest.times", ["07:00", "17:30"]):
+        h, m = t.split(":")
+        slot = local.replace(hour=int(h), minute=int(m), second=0, microsecond=0)
+        if slot <= local:
+            slot += timedelta(days=1)
+        if best is None or slot < best[0]:
+            best = (slot, t)
+    return best
+
+
 def collect_alerts(pipe: Pipeline, since: datetime, until: datetime) -> List[StoryAlert]:
     cfg, store = pipe.cfg, pipe.store
     rows = store.db.execute(
